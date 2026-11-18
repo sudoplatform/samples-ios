@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		09728EB230AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 09728EAB30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		09728EBA30AD06C50043DF6A /* SudoTelephonyNotificationExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 09728EB930AD06C50043DF6A /* SudoTelephonyNotificationExtension */; };
 		09ADBA203092F5560067B54B /* SudoUser in Frameworks */ = {isa = PBXBuildFile; productRef = 09ADBA1F3092F5560067B54B /* SudoUser */; };
 		09ADBA233092F72B0067B54B /* SudoKeyManager in Frameworks */ = {isa = PBXBuildFile; productRef = 09ADBA223092F72B0067B54B /* SudoKeyManager */; };
 		09ADBA263092F7A50067B54B /* SudoEntitlements in Frameworks */ = {isa = PBXBuildFile; productRef = 09ADBA253092F7A50067B54B /* SudoEntitlements */; };
@@ -16,14 +18,57 @@
 		09EDD687309B08EC005E6473 /* SudoTelephonyCommon in Frameworks */ = {isa = PBXBuildFile; productRef = 09EDD686309B08EC005E6473 /* SudoTelephonyCommon */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		09728EB030AD066B0043DF6A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0962B65C3092EFFE000B10D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 09728EAA30AD066B0043DF6A;
+			remoteInfo = TelephonyExampleNotificationServiceExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		09728EB730AD066B0043DF6A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				09728EB230AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		0962B6643092EFFE000B10D9 /* TelephonyExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TelephonyExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		09728EAB30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TelephonyExampleNotificationServiceExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		09728EB330AD066B0043DF6A /* Exceptions for "TelephonyExampleNotificationServiceExtension" folder in "TelephonyExampleNotificationServiceExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 09728EAA30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		0962B6663092EFFE000B10D9 /* TelephonyExample */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = TelephonyExample;
+			sourceTree = "<group>";
+		};
+		09728EAC30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				09728EB330AD066B0043DF6A /* Exceptions for "TelephonyExampleNotificationServiceExtension" folder in "TelephonyExampleNotificationServiceExtension" target */,
+			);
+			path = TelephonyExampleNotificationServiceExtension;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -43,6 +88,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		09728EA830AD066B0043DF6A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09728EBA30AD06C50043DF6A /* SudoTelephonyNotificationExtension in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -50,6 +103,8 @@
 			isa = PBXGroup;
 			children = (
 				0962B6663092EFFE000B10D9 /* TelephonyExample */,
+				09728EAC30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension */,
+				09728EB830AD06C50043DF6A /* Frameworks */,
 				0962B6653092EFFE000B10D9 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -58,8 +113,16 @@
 			isa = PBXGroup;
 			children = (
 				0962B6643092EFFE000B10D9 /* TelephonyExample.app */,
+				09728EAB30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		09728EB830AD06C50043DF6A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -74,10 +137,12 @@
 				0962B6623092EFFE000B10D9 /* Resources */,
 				0962B6A13092F90000AB0001 /* Copy Test Keys (Debug) */,
 				0962B6A23092F90000AB0002 /* Swift Lint */,
+				09728EB730AD066B0043DF6A /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				09728EB130AD066B0043DF6A /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				0962B6663092EFFE000B10D9 /* TelephonyExample */,
@@ -96,6 +161,29 @@
 			productReference = 0962B6643092EFFE000B10D9 /* TelephonyExample.app */;
 			productType = "com.apple.product-type.application";
 		};
+		09728EAA30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09728EB430AD066B0043DF6A /* Build configuration list for PBXNativeTarget "TelephonyExampleNotificationServiceExtension" */;
+			buildPhases = (
+				09728EA730AD066B0043DF6A /* Sources */,
+				09728EA830AD066B0043DF6A /* Frameworks */,
+				09728EA930AD066B0043DF6A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				09728EAC30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension */,
+			);
+			name = TelephonyExampleNotificationServiceExtension;
+			packageProductDependencies = (
+				09728EB930AD06C50043DF6A /* SudoTelephonyNotificationExtension */,
+			);
+			productName = TelephonyExampleNotificationServiceExtension;
+			productReference = 09728EAB30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -107,6 +195,9 @@
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					0962B6633092EFFE000B10D9 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					09728EAA30AD066B0043DF6A = {
 						CreatedOnToolsVersion = 26.3;
 					};
 				};
@@ -134,12 +225,20 @@
 			projectRoot = "";
 			targets = (
 				0962B6633092EFFE000B10D9 /* TelephonyExample */,
+				09728EAA30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		0962B6623092EFFE000B10D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09728EA930AD066B0043DF6A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -197,7 +296,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		09728EA730AD066B0043DF6A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		09728EB130AD066B0043DF6A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 09728EAA30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension */;
+			targetProxy = 09728EB030AD066B0043DF6A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		0962B66D3092EFFF000B10D9 /* Debug */ = {
@@ -389,6 +503,66 @@
 			};
 			name = Release;
 		};
+		09728EB530AD066B0043DF6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TelephonyExampleNotificationServiceExtension/TelephonyExampleNotificationServiceExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 33X5MJEM2D;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TelephonyExampleNotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "TelephonyExample Notifications";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sudoplatform.TelephonyExample.NotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		09728EB630AD066B0043DF6A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TelephonyExampleNotificationServiceExtension/TelephonyExampleNotificationServiceExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 33X5MJEM2D;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TelephonyExampleNotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "TelephonyExample Notifications";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sudoplatform.TelephonyExample.NotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -406,6 +580,15 @@
 			buildConfigurations = (
 				0962B6703092EFFF000B10D9 /* Debug */,
 				0962B6713092EFFF000B10D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		09728EB430AD066B0043DF6A /* Build configuration list for PBXNativeTarget "TelephonyExampleNotificationServiceExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09728EB530AD066B0043DF6A /* Debug */,
+				09728EB630AD066B0043DF6A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -458,12 +641,17 @@
 			repositoryURL = "https://github.com/sudoplatform/sudo-telephony-ios";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 4.0.0;
+				minimumVersion = 5.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		09728EB930AD06C50043DF6A /* SudoTelephonyNotificationExtension */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09EDD683309B08EC005E6473 /* XCRemoteSwiftPackageReference "sudo-telephony-ios" */;
+			productName = SudoTelephonyNotificationExtension;
+		};
 		09ADBA1F3092F5560067B54B /* SudoUser */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 09ADBA1E3092F5560067B54B /* XCRemoteSwiftPackageReference "sudo-user-ios" */;

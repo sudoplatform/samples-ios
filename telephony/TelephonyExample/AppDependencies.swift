@@ -45,6 +45,9 @@ struct AppDependencies {
     /// Notices when the user's session has expired, so the app can send them back to sign in.
     let session: SessionMonitor
 
+    /// Registers this device for telephony push notifications and holds its notification settings.
+    let pushNotifications: PushNotifications
+
     /// The namespace the telephony SDK stores its keys under, which key backup imports phone number keys into.
     static let telephonyKeyNamespace = "tel"
 
@@ -67,6 +70,7 @@ struct AppDependencies {
         self.authenticator = authenticator
         telephony = TelephonySession()
         session = SessionMonitor(userClient: userClient)
+        pushNotifications = PushNotifications(userClient: userClient)
     }
 
     @MainActor
@@ -167,12 +171,14 @@ struct AppDependencies {
         try await telephonyClient?.reset()
     }
 
-    /// Drops the signed out user's telephony client, so the next sign in creates one with the key mode chosen then.
+    /// Drops the signed out user's telephony client, so the next sign in creates one with the key mode chosen then, and forgets
+    /// their push notification registration.
     @MainActor
     private func stopTelephony() {
         telephony.client = nil
         telephony.enforcesSingletonKeyPair = false
         telephony.keyNeedsBackup = false
+        pushNotifications.didSignOut()
     }
 
     /// Makes sure SudoProfiles has a key to encrypt new Sudo claims with. Its client only generates one when it's created at launch,

@@ -29,6 +29,9 @@ struct TelephonyExampleApp: App {
                             isSessionExpired = false
                             AppDelegate.dependencies.session.didSignIn()
                             isSignedIn = true
+                            Task {
+                                await AppDelegate.dependencies.pushNotifications.didSignIn()
+                            }
                         }
                     }
                 }

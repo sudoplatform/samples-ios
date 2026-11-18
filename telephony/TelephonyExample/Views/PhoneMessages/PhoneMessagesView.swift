@@ -88,6 +88,13 @@ struct PhoneMessagesView: View {
         }
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
+                NavigationLink {
+                    PhoneNumberSettingsView(phoneNumber: viewModel.phoneNumber)
+                } label: {
+                    Label("Settings", systemImage: "gearshape")
+                }
+            }
+            ToolbarItem(placement: .primaryAction) {
                 if viewModel.isReleasing {
                     ProgressView()
                 } else {

@@ -128,6 +128,15 @@
       }
     },
     {
+      "identity" : "sudo-notification-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sudoplatform/sudo-notification-ios.git",
+      "state" : {
+        "revision" : "1e67f3c7b5a568a0aeb5b09e79d5a5fd14b889df",
+        "version" : "6.0.0"
+      }
+    },
+    {
       "identity" : "sudo-profiles-ios",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sudoplatform/sudo-profiles-ios",
@@ -141,8 +150,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sudoplatform/sudo-telephony-ios",
       "state" : {
-        "revision" : "f2ce85e7ad20e28e03fc8e84bd12aa1e69c18b68",
-        "version" : "4.0.0"
+        "revision" : "25303ac84314805500a39297129b7b2a168d79a6",
+        "version" : "5.0.0"
       }
     },
     {

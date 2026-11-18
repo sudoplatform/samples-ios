@@ -8,7 +8,7 @@ import SwiftUI
 
 extension View {
 
-    /// Asks the user to confirm deleting a message.
+    /// Ask the user to confirm deleting a message.
     func deleteMessageConfirmation(isPresented: Binding<Bool>, onConfirm: @escaping () -> Void) -> some View {
         alert("Delete Message?", isPresented: isPresented) {
             Button("Cancel", role: .cancel) {}

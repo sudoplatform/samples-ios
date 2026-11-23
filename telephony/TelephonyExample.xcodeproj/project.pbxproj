@@ -71,6 +71,11 @@
 			path = TelephonyExampleNotificationServiceExtension;
 			sourceTree = "<group>";
 		};
+		09A1B2C330B5000100F5A1E0 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -104,6 +109,7 @@
 			children = (
 				0962B6663092EFFE000B10D9 /* TelephonyExample */,
 				09728EAC30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension */,
+				09A1B2C330B5000100F5A1E0 /* Shared */,
 				09728EB830AD06C50043DF6A /* Frameworks */,
 				0962B6653092EFFE000B10D9 /* Products */,
 			);
@@ -146,6 +152,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				0962B6663092EFFE000B10D9 /* TelephonyExample */,
+				09A1B2C330B5000100F5A1E0 /* Shared */,
 			);
 			name = TelephonyExample;
 			packageProductDependencies = (
@@ -175,6 +182,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				09728EAC30AD066B0043DF6A /* TelephonyExampleNotificationServiceExtension */,
+				09A1B2C330B5000100F5A1E0 /* Shared */,
 			);
 			name = TelephonyExampleNotificationServiceExtension;
 			packageProductDependencies = (
@@ -641,7 +649,7 @@
 			repositoryURL = "https://github.com/sudoplatform/sudo-telephony-ios";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 5.0.0;
+				minimumVersion = 6.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

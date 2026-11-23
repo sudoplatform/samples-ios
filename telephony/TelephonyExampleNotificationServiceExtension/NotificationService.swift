@@ -11,7 +11,8 @@ import UserNotifications
 /// Decrypts telephony push notifications and shows the sender and a preview of the message in place of the service's placeholder
 /// text. Anything it can't decode is shown as it arrived.
 ///
-/// Uses the same key namespace as the app, `tel`, and the same keychain access group, so it can read the app's phone number keys.
+/// Uses the same key namespace as the app, `KeyNamespaces.telephony`, and the same keychain access group, so it can read the app's
+/// phone number keys.
 final class NotificationService: UNNotificationServiceExtension {
 
     // MARK: - Properties
@@ -36,7 +37,7 @@ final class NotificationService: UNNotificationServiceExtension {
 
         guard
             let notifiableClient = try? DefaultSudoNotifiableClient(
-                notifiableClients: [DefaultSudoTelephonyNotifiableClient(keyNamespace: "tel")]
+                notifiableClients: [DefaultSudoTelephonyNotifiableClient(keyNamespace: KeyNamespaces.telephony)]
             ),
             let data = notifiableClient.extractData(fromNotificationContent: content),
             let message = notifiableClient.decodeData(data: data) as? PhoneMessageReceivedNotification

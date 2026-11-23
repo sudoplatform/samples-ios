@@ -48,9 +48,6 @@ struct AppDependencies {
     /// Registers this device for telephony push notifications and holds its notification settings.
     let pushNotifications: PushNotifications
 
-    /// The namespace the telephony SDK stores its keys under, which key backup imports phone number keys into.
-    static let telephonyKeyNamespace = "tel"
-
     /// Holds the telephony client for the signed in session. A reference, so every copy of these dependencies sees the client
     /// created at sign in.
     private let telephony: TelephonySession
@@ -103,7 +100,7 @@ struct AppDependencies {
         telephony.enforcesSingletonKeyPair = enforceSingletonKeyPair
         do {
             telephony.client = try DefaultSudoTelephonyClient(
-                keyNamespace: Self.telephonyKeyNamespace,
+                keyNamespace: KeyNamespaces.telephony,
                 userClient: userClient,
                 config: SudoTelephonyClientConfig(enforceSingletonKeyPair: enforceSingletonKeyPair)
             )

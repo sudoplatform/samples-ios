@@ -150,8 +150,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sudoplatform/sudo-telephony-ios",
       "state" : {
-        "revision" : "25303ac84314805500a39297129b7b2a168d79a6",
-        "version" : "5.0.0"
+        "revision" : "fda53eeb83615bfc3146d5aca6067d4969114f8e",
+        "version" : "6.0.0"
       }
     },
     {

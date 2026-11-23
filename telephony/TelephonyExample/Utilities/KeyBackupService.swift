@@ -5,7 +5,6 @@
 //
 
 import Foundation
-import Gzip
 import SudoLogging
 @preconcurrency import SudoProfiles
 @preconcurrency import SudoTelephony
@@ -172,28 +171,14 @@ final class DefaultKeyBackupService: KeyBackupService, @unchecked Sendable {
         }
     }
 
-    /// The archive with every key moved into `namespace`. The archive keeps each key's namespace, and the SDK's key manager skips
-    /// any key whose namespace isn't its own, including keys with none, as in Android's archives. So keys from another app or
-    /// platform must be moved first, as for Sudo keys. An archive that can't be read is returned unchanged, so the SDK reports why.
-    private static func archive(_ archive: Data, movedToNamespace namespace: String) -> Data {
-        guard let json = try? archive.gunzipped(),
-              var contents = (try? JSONSerialization.jsonObject(with: json)) as? [String: Any],
-              let keys = contents["Keys"] as? [[String: Any]] else {
-            return archive
-        }
-        contents["Keys"] = keys.map { key in key.merging(["NameSpace": namespace]) { _, new in new } }
-        guard let movedJSON = try? JSONSerialization.data(withJSONObject: contents), let moved = try? movedJSON.gzipped() else {
-            return archive
-        }
-        return moved
-    }
-
-    /// Replaces this device's phone number keys with the backup's. The SDK deletes the existing keys first, so they're put back if
-    /// the import fails rather than leave the device with none.
+    /// Replaces this device's phone number keys with the backup's. The SDK deletes the existing keys before saving the archive's,
+    /// so they're put back if the import fails rather than leave the device with none.
     private func importTelephonyKeys(_ archive: Data, telephonyClient: SudoTelephonyClient) throws {
         let existingArchive = try? exportTelephonyKeys()
         do {
-            try telephonyClient.importKeys(archiveData: Self.archive(archive, movedToNamespace: AppDependencies.telephonyKeyNamespace))
+            // Every platform stores telephony keys under the same namespace, so the archive imports as it is. The SDK refuses
+            // an archive with keys outside its namespace, such as one from an older Android release, before removing any keys.
+            try telephonyClient.importKeys(archiveData: archive)
         } catch {
             Logger.sampleLogger.error("Failed to import phone number keys: \(error)")
             if let existingArchive {

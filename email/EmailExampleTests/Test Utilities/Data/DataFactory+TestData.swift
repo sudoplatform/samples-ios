@@ -19,7 +19,7 @@ extension DataFactory {
                 fatalError("Failed to load file from bundle: \(resource).\(ext ?? "")")
             }
             do {
-                return try String(contentsOf: url)
+                return try String(contentsOf: url, encoding: .utf8)
             } catch {
                 fatalError("Failed to load file from bundle: \(resource).\(ext ?? ""). Error: \(error.localizedDescription)")
             }

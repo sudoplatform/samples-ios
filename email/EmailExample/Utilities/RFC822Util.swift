@@ -40,6 +40,8 @@ class RFC822Util {
 
     static func fromPlainText(_ data: Data) throws -> BasicRFC822Message {
         let parser = MimeParser()
+        // Decode leniently, replacing invalid UTF-8, so a message with a few bad bytes still parses.
+        // swiftlint:disable:next optional_data_string_conversion
         let stringData = String(decoding: data, as: UTF8.self)
         guard let mime = try? parser.parse(stringData) else {
             throw RFC822Error.mimeParserError

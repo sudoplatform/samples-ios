@@ -9,7 +9,8 @@ import Foundation
 import SudoNotificationExtension
 @testable import SudoEmailNotificationExtension
 
-class SudoEmailNotifiableClientMock: SudoNotifiableClient {
+// Only used from one test at a time, so unchecked Sendable is safe.
+class SudoEmailNotifiableClientMock: SudoNotifiableClient, @unchecked Sendable {
     let serviceName = "emService"
 
     

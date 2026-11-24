@@ -68,8 +68,11 @@ final class SwipeActionResolverTests: XCTestCase {
                 expectedActions = ["Delete"]
             }
 
-            XCTAssertEqual(actions, expectedActions,
-                "External alias with status \(status) should have actions \(expectedActions), got \(actions)")
+            XCTAssertEqual(
+                actions,
+                expectedActions,
+                "External alias with status \(status) should have actions \(expectedActions), got \(actions)"
+            )
         }
     }
 
@@ -93,8 +96,11 @@ final class SwipeActionResolverTests: XCTestCase {
             let actions = SwipeActionResolver.actions(for: alias)
 
             XCTAssertFalse(actions.isEmpty, "External aliases should always have actions")
-            XCTAssertEqual(actions.last, "Delete",
-                "External alias should have 'Delete' as last action, got '\(actions.last ?? "nil")'")
+            XCTAssertEqual(
+                actions.last,
+                "Delete",
+                "External alias should have 'Delete' as last action, got '\(actions.last ?? "nil")'"
+            )
         }
     }
 
@@ -109,7 +115,10 @@ final class SwipeActionResolverTests: XCTestCase {
             firstActions.insert(actions[0])
         }
 
-        XCTAssertEqual(firstActions.count, 3,
-            "Each status should produce a distinct first action. Got: \(firstActions)")
+        XCTAssertEqual(
+            firstActions.count,
+            3,
+            "Each status should produce a distinct first action. Got: \(firstActions)"
+        )
     }
 }

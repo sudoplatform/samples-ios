@@ -10,17 +10,14 @@ import SudoUser
 import SudoProfiles
 import SudoNotification
 
-@UIApplicationMain
+/// Whilst this app is a SwiftUI app, the app delegate sets up the Sudo Platform clients at launch and handles push notification
+/// registration.
 @MainActor
-class AppDelegate: UIResponder, UIApplicationDelegate {
+final class AppDelegate: NSObject, UIApplicationDelegate {
 
     // MARK: - Properties: Static
 
     nonisolated(unsafe) static var dependencies: AppDependencies!
-
-    // MARK: - Properties
-
-    var window: UIWindow?
 
     // MARK: - Lifecycle
 
@@ -59,9 +56,6 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
             application.registerForRemoteNotifications()
         }
 
-        window = UIWindow(frame: UIScreen.main.bounds)
-        window!.rootViewController = UIStoryboard(name: "Main", bundle: nil).instantiateInitialViewController()!
-        window!.makeKeyAndVisible()
         return true
     }
 

@@ -8,7 +8,9 @@
 import SudoUser
 import Foundation
 
-class AuthenticatorMockSpy: Authenticator {
+import UIKit
+
+class AuthenticatorMockSpy: Authenticator, @unchecked Sendable {
 
     static var defaultError: Error {
         return NSError(domain: "unit-test", code: 0, userInfo: nil) as Error
@@ -37,5 +39,30 @@ class AuthenticatorMockSpy: Authenticator {
     var resetCalled = false
     func reset() throws {
         resetCalled = true
+    }
+
+    var isRegisteredResult = false
+    func isRegistered() async throws -> Bool {
+        isRegisteredResult
+    }
+
+    var isSignedInResult = false
+    func isSignedIn() async throws -> Bool {
+        isSignedInResult
+    }
+
+    var signInWithKeyCalled = false
+    func signInWithKey() async throws {
+        signInWithKeyCalled = true
+    }
+
+    var federatedSignInCalled = false
+    func federatedSignIn(presentationAnchor: UIWindow) async throws {
+        federatedSignInCalled = true
+    }
+
+    var federatedSignOutCalled = false
+    func federatedSignOut(presentationAnchor: UIWindow) async throws {
+        federatedSignOutCalled = true
     }
 }

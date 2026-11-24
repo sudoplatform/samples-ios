@@ -41,7 +41,8 @@ class EmailExampleNotificationService: UNNotificationServiceExtension {
         }
         
         if (self.sudoEmailNotifiableClient == nil) {
-            self.sudoEmailNotifiableClient = DefaultSudoEmailNotifiableClient(keyNamespace: "eml")
+            // The same namespace as the app, so it can read the app's email keys.
+            self.sudoEmailNotifiableClient = DefaultSudoEmailNotifiableClient(keyNamespace: KeyNamespaces.email)
         }
         if (self.sudoNotifiableClient == nil) {
             do {

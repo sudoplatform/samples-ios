@@ -1,7 +1,7 @@
 import Foundation
 
 /// Utility for validating email address format.
-/// Used by CreateEmailAliasViewController to validate external email input.
+/// Used by `CreateEmailAliasViewModel` to validate external email input.
 struct EmailValidation {
 
     /// Maximum allowed length for an email address (RFC 5321).
@@ -37,10 +37,8 @@ struct EmailValidation {
         }
 
         // Every segment must be non-empty (characters on both sides of each dot)
-        for segment in domainSegments {
-            if segment.isEmpty {
-                return false
-            }
+        if domainSegments.contains(where: \.isEmpty) {
+            return false
         }
 
         return true

@@ -25,6 +25,6 @@ class DefaultFileReadable: FileReadable, @unchecked Sendable {
     }
 
     func contentsOfFile(forPath path: String) throws -> String {
-        return try String(contentsOfFile: path)
+        return try String(contentsOfFile: path, encoding: .utf8)
     }
 }

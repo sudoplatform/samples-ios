@@ -7,57 +7,53 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0CB349EC2C40B3C900C31065 /* ImagePickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CB349EB2C40B3C800C31065 /* ImagePickerViewController.swift */; };
-		511C50712BE0ACC5006A377E /* UIView+Clickable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 511C50702BE0ACC5006A377E /* UIView+Clickable.swift */; };
-		511C50742BE0B99E006A377E /* EmailAttachmentsListController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 511C50732BE0B99E006A377E /* EmailAttachmentsListController.swift */; };
-		511C50772BE14BF1006A377E /* UIImage+ToAttributedString.swift in Sources */ = {isa = PBXBuildFile; fileRef = 511C50762BE14BF1006A377E /* UIImage+ToAttributedString.swift */; };
+		01604E90F9FB11BA5A11E24B /* MessageDateFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9135CF846B79FEC764FED9E5 /* MessageDateFormatter.swift */; };
+		1384FF1CD05E1891E245B500 /* KeyBackupPasswordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54A3D73FD3AF2CA876ADCC6 /* KeyBackupPasswordView.swift */; };
+		153F6FA2F0E957D431A20AEF /* EmailMessageRowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE0315979BA332515CDA294 /* EmailMessageRowTests.swift */; };
+		1A7A67E5C336A6462D123F6B /* SampleButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69F1E4595BC1D3518DD15C76 /* SampleButton.swift */; };
+		1C6336A1C0180047A67A2862 /* SendEmailMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 794744B3947CF06550769197 /* SendEmailMessageView.swift */; };
+		1E2AF4518E305E189A83F09B /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAECF8C8F0BA4CFF1ADE9F20 /* HomeViewModel.swift */; };
+		1E3EA2FB8072C550B6DE523D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BC632F081F351A819ED30BE /* HomeView.swift */; };
+		2809FC633BEEB415C8136C7A /* KeyNamespaces.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB818C009DFF7B091577C82A /* KeyNamespaces.swift */; };
+		2B4A4C2A6E6B8626F77B61C6 /* EntitlementsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B2496EB629E6E0FA709DB77 /* EntitlementsViewModel.swift */; };
+		2D3DFB46D1DD780ACDF8F206 /* AuthenticationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60C32EA5BE96EC01DA31AF1D /* AuthenticationViewModel.swift */; };
+		315B580CEC7BAA3C99AAEDF6 /* Toast.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9512648619584B185C96E91 /* Toast.swift */; };
+		33896E7696264D94FC381B95 /* UserDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CB327B85C92B573297C717C /* UserDetailsViewModel.swift */; };
+		347124C2F642D24EE8E5A629 /* UserDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B54062AC66154F23420E6343 /* UserDetailsView.swift */; };
+		35281CB8F80CF8F3DDBDB3BD /* CreateSudoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10947CA4A1DA3CED4EE34B5A /* CreateSudoView.swift */; };
+		3B7CC14CD561C1B9CF946489 /* EditSudoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 869CA2BA3D797B87013E5690 /* EditSudoView.swift */; };
+		3C249602DDB7479585FF082F /* KeyNamespaces.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB818C009DFF7B091577C82A /* KeyNamespaces.swift */; };
+		3C24E9526B684E2A38C40157 /* CustomFolderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6193BE5AFDBEC3F5E89B9BF8 /* CustomFolderViewModel.swift */; };
+		43FAA9C33E1D8E69E098DE10 /* KeyImportExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEFE23F716DC3A60E4B262A3 /* KeyImportExportView.swift */; };
 		511C507A2BE21924006A377E /* anonyome.png in Resources */ = {isa = PBXBuildFile; fileRef = 51B8E15F2BD88877000366F4 /* anonyome.png */; };
 		51B8E1602BD88877000366F4 /* anonyome.png in Resources */ = {isa = PBXBuildFile; fileRef = 51B8E15F2BD88877000366F4 /* anonyome.png */; };
-		51B8E1622BD8B1D4000366F4 /* FilePickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51B8E1612BD8B1D4000366F4 /* FilePickerViewController.swift */; };
+		554DC4314A2D96ACF46081C3 /* CreateEmailAddressViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7D1EA7D7AB320A79214B510 /* CreateEmailAddressViewModelTests.swift */; };
+		56E2F60E8EEF56681FD17607 /* UpdateEmailAliasViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40CCDE8F31C8F761865DB5B2 /* UpdateEmailAliasViewModel.swift */; };
+		5CC8C8AF4EB067E82B2362E5 /* SudoDetailViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01941E1660B9EBB8F06A94F /* SudoDetailViewModelTests.swift */; };
 		5D22F42E2C1AA78200AE54C9 /* SudoNotificationClientMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D22F42D2C1AA78200AE54C9 /* SudoNotificationClientMock.swift */; };
 		5D22F4322C1AAD6A00AE54C9 /* Data+Print.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D22F4312C1AAD6A00AE54C9 /* Data+Print.swift */; };
 		5D22F4342C1AAE9D00AE54C9 /* AppDelegate+UNUserNotificationCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D22F4332C1AAE9D00AE54C9 /* AppDelegate+UNUserNotificationCenter.swift */; };
 		5D327CBE2C321D850010D1BA /* SudoEmailNotifiableClientMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D327CBD2C321D850010D1BA /* SudoEmailNotifiableClientMock.swift */; };
 		5D327CC42C322B5A0010D1BA /* EmailExampleNotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D86DB142C12692E0061BF58 /* EmailExampleNotificationService.swift */; };
+		5D4F70EC5F7294288FBB7E35 /* KeyNamespaces.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB818C009DFF7B091577C82A /* KeyNamespaces.swift */; };
 		5D86DB152C12692E0061BF58 /* EmailExampleNotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D86DB142C12692E0061BF58 /* EmailExampleNotificationService.swift */; };
 		5D86DB192C12692E0061BF58 /* EmailExampleNotificationServiceExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5D86DB122C12692E0061BF58 /* EmailExampleNotificationServiceExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		5D86DB242C1269450061BF58 /* EmailExampleNotificationServiceExtensionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D86DB232C1269450061BF58 /* EmailExampleNotificationServiceExtensionTests.swift */; };
-		5DD45E2F2C29327F004E2979 /* EmailAddressSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DD45E2E2C29327F004E2979 /* EmailAddressSettingsViewController.swift */; };
-		5DD45E312C298210004E2979 /* EmailAddressSettingsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 5DD45E302C298210004E2979 /* EmailAddressSettingsViewController.xib */; };
-		67014B5924983E77008733E8 /* EmailMessageListViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 67014B5824983E77008733E8 /* EmailMessageListViewController.xib */; };
-		67014B5D24983FC6008733E8 /* EmailMessageListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67014B5C24983FC6008733E8 /* EmailMessageListViewController.swift */; };
-		67014B60249AC360008733E8 /* EmailMessageTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 67014B5F249AC360008733E8 /* EmailMessageTableViewCell.xib */; };
-		67014B62249AC482008733E8 /* EmailMessageTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67014B61249AC482008733E8 /* EmailMessageTableViewCell.swift */; };
+		5F087AD73BD515C8CDEF9145 /* EmailAddressSettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D02839D34A9E81B420800252 /* EmailAddressSettingsViewModel.swift */; };
+		646B768C4E500E7D1E2AC26A /* KeyBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 883F3B8E53877B42758627D9 /* KeyBackup.swift */; };
 		67014B64249ADBCD008733E8 /* Date+Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67014B63249ADBCD008733E8 /* Date+Formatting.swift */; };
+		67462D9408DC3CD8F4479A12 /* CreateEmailAliasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 631FDC956B4FC2CF2BB00CD4 /* CreateEmailAliasView.swift */; };
+		67B212155AB4AF17AE2B82C0 /* SudoLogging+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D44004DA90C30B863EBCE67 /* SudoLogging+Extension.swift */; };
 		67C8207C24A9ABC400E5D113 /* RFC822Util.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67C8207B24A9ABC400E5D113 /* RFC822Util.swift */; };
 		67C8207E24AAA1FA00E5D113 /* RFC822UtilTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67C8207D24AAA1FA00E5D113 /* RFC822UtilTest.swift */; };
-		67C8208024B2AEDD00E5D113 /* SendEmailMessageViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67C8207F24B2AEDD00E5D113 /* SendEmailMessageViewControllerTests.swift */; };
-		8403255D24C5194A0049C403 /* LearnMoreViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8403255C24C5194A0049C403 /* LearnMoreViewTests.swift */; };
+		685DA63C3FB4C411DD3C59EE /* ReadEmailMessageViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36037A3620E037017B65D6C6 /* ReadEmailMessageViewModelTests.swift */; };
+		68CFF52A326C7017817D24D6 /* SudoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4B77369482538DFD6FE0AFA /* SudoDetailView.swift */; };
+		7C5B285921E98BA7A6F21685 /* KeyImportExportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 562AB1829B9979AA1C9435C3 /* KeyImportExportViewModel.swift */; };
 		8403255F24C51C000049C403 /* AuthenticatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8403255E24C51C000049C403 /* AuthenticatorTests.swift */; };
 		8403256124C51CB50049C403 /* KeyManagerMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8403256024C51CB50049C403 /* KeyManagerMock.swift */; };
 		8403256324C5213A0049C403 /* FileReadable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8403256224C5213A0049C403 /* FileReadable.swift */; };
 		8403256524C5214B0049C403 /* FileReadableMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8403256424C5214B0049C403 /* FileReadableMock.swift */; };
-		840D86D2249315C8008E4BE5 /* EmailAddressListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 840D86D0249315C8008E4BE5 /* EmailAddressListViewController.swift */; };
-		840D86D3249315C8008E4BE5 /* EmailAddressListViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 840D86D1249315C8008E4BE5 /* EmailAddressListViewController.xib */; };
-		840D86D924932C8A008E4BE5 /* CreateEmailAddressViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 840D86D724932C8A008E4BE5 /* CreateEmailAddressViewController.swift */; };
-		840D86DA24932C8A008E4BE5 /* CreateEmailAddressViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 840D86D824932C8A008E4BE5 /* CreateEmailAddressViewController.xib */; };
-		8412525F2533D7A100C98ED3 /* InputFormTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8412525D2533D7A100C98ED3 /* InputFormTableViewCell.xib */; };
-		841252602533D7A100C98ED3 /* InputFormTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8412525E2533D7A100C98ED3 /* InputFormTableViewCell.swift */; };
-		8428891C249AE3EB00D39E6C /* ReadEmailMessageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8428891A249AE3EB00D39E6C /* ReadEmailMessageViewController.swift */; };
-		8428891D249AE3EB00D39E6C /* ReadEmailMessageViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8428891B249AE3EB00D39E6C /* ReadEmailMessageViewController.xib */; };
-		84288920249AE44F00D39E6C /* SendEmailMessageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8428891E249AE44F00D39E6C /* SendEmailMessageViewController.swift */; };
-		84288921249AE44F00D39E6C /* SendEmailMessageViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8428891F249AE44F00D39E6C /* SendEmailMessageViewController.xib */; };
-		84309D3F2463DC7600F48ECC /* UIView+NibLoadable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84309D3E2463DC7600F48ECC /* UIView+NibLoadable.swift */; };
-		84309D5F2463FFEC00F48ECC /* LearnMoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84309D5E2463FFEC00F48ECC /* LearnMoreView.swift */; };
-		84309D612463FFF900F48ECC /* LearnMoreView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84309D602463FFF900F48ECC /* LearnMoreView.xib */; };
-		8440400D245AB56D00B2EBF2 /* CreateSudoViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8440400C245AB56D00B2EBF2 /* CreateSudoViewController.xib */; };
-		845A8B34247204E600FAFB42 /* ActivityAlertViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845A8B32247204E600FAFB42 /* ActivityAlertViewController.swift */; };
-		845A8B35247204E600FAFB42 /* ActivityAlertViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 845A8B33247204E600FAFB42 /* ActivityAlertViewController.xib */; };
-		8470A693245B7DC900575C26 /* RegistrationViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8470A692245B7DC900575C26 /* RegistrationViewController.xib */; };
 		8470C8EE245ACCB400439F92 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8470C8ED245ACCB400439F92 /* AppDependencies.swift */; };
-		8470C8F2245AD0E200439F92 /* MainMenuViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8470C8F0245AD0E200439F92 /* MainMenuViewController.swift */; };
-		8470C8F3245AD0E200439F92 /* MainMenuViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8470C8F1245AD0E200439F92 /* MainMenuViewController.xib */; };
-		8470C8F5245AD55700439F92 /* SudoListViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8470C8F4245AD55700439F92 /* SudoListViewController.xib */; };
 		84770AC124C9008E00FC8C8D /* ComplexBase64Email.txt in Resources */ = {isa = PBXBuildFile; fileRef = 84770AC024C9008E00FC8C8D /* ComplexBase64Email.txt */; };
 		84770AC324C9020200FC8C8D /* DataFactory+TestData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84770AC224C9020200FC8C8D /* DataFactory+TestData.swift */; };
 		84770AC524C9072A00FC8C8D /* ComplexDataEmail.txt in Resources */ = {isa = PBXBuildFile; fileRef = 84770AC424C9072A00FC8C8D /* ComplexDataEmail.txt */; };
@@ -66,36 +62,25 @@
 		847EF2C024BE790C00423B74 /* EmailMessage+CreatedDescendingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847EF2BF24BE790C00423B74 /* EmailMessage+CreatedDescendingTests.swift */; };
 		847EF2C224BE796F00423B74 /* DataFactoryNamespace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847EF2C124BE796F00423B74 /* DataFactoryNamespace.swift */; };
 		847EF2C424BE799000423B74 /* DataFactory+EmailSDK.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847EF2C324BE799000423B74 /* DataFactory+EmailSDK.swift */; };
-		847EF2CB24BFE49500423B74 /* DateLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847EF2CA24BFE49500423B74 /* DateLabel.swift */; };
-		847EF2D024BFE5EB00423B74 /* DateLabelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847EF2CF24BFE5EB00423B74 /* DateLabelTests.swift */; };
 		848314EA24B7E564004E89EA /* AuthenticatorMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848314E924B7E564004E89EA /* AuthenticatorMock.swift */; };
 		848314EC24B7E7E2004E89EA /* AppDelegate+IsUnitTestRunning.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848314EB24B7E7E2004E89EA /* AppDelegate+IsUnitTestRunning.swift */; };
 		8483150B24B82113004E89EA /* UITableViewMockSpy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8483150A24B82113004E89EA /* UITableViewMockSpy.swift */; };
 		8483150D24B82BC7004E89EA /* UITableViewCellMockSpy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8483150C24B82BC7004E89EA /* UITableViewCellMockSpy.swift */; };
-		8483151124B84ABF004E89EA /* EmailMessageTableViewCellTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8483151024B84ABF004E89EA /* EmailMessageTableViewCellTests.swift */; };
 		8483152224BC3B11004E89EA /* AnyError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8483152124BC3B11004E89EA /* AnyError.swift */; };
-		84A4560B24B59916002DBF0D /* EmailMessageListViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A4560A24B59916002DBF0D /* EmailMessageListViewControllerTests.swift */; };
-		84EC6CAD24C1652B008FDED4 /* BodyTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84EC6CAB24C1652B008FDED4 /* BodyTableViewCell.swift */; };
-		84EC6CAE24C1652B008FDED4 /* BodyTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84EC6CAC24C1652B008FDED4 /* BodyTableViewCell.xib */; };
-		84EC6CB124C169E3008FDED4 /* HeaderTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84EC6CAF24C169E3008FDED4 /* HeaderTableViewCell.swift */; };
-		84EC6CB224C169E3008FDED4 /* HeaderTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84EC6CB024C169E3008FDED4 /* HeaderTableViewCell.xib */; };
-		953890802963F6E100EE81EA /* FolderSwitcherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9538907F2963F6E100EE81EA /* FolderSwitcherView.swift */; };
+		8658E324F7D631A7BC82DC0E /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = C15F96947CF35082A49D1712 /* Router.swift */; };
+		9104F70830F7238016878534 /* SessionMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63EAE3BA314D2A4C3C905A7E /* SessionMonitor.swift */; };
 		9557447824A42AFE0057A845 /* SendEmailInputData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9557447724A42AFE0057A845 /* SendEmailInputData.swift */; };
-		9557447E24A5C0320057A845 /* RegistrationViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9557447D24A5C0320057A845 /* RegistrationViewControllerTests.swift */; };
 		9557448124A5C1120057A845 /* EmailExampleTestUtility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9557448024A5C1120057A845 /* EmailExampleTestUtility.swift */; };
 		9557448424A5C2BD0057A845 /* SudoProfilesClientMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9557448324A5C2BD0057A845 /* SudoProfilesClientMock.swift */; };
-		9566E3CD2505E8E2002A2DD3 /* CreateEmailAddressViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9566E3CC2505E8E2002A2DD3 /* CreateEmailAddressViewControllerTests.swift */; };
-		9566E3D025084FB9002A2DD3 /* EmailAddressListViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9566E3CF25084FB9002A2DD3 /* EmailAddressListViewControllerTests.swift */; };
-		9566E3D42509ABFD002A2DD3 /* SudoListViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9566E3D32509ABFD002A2DD3 /* SudoListViewControllerTests.swift */; };
-		9566E3D72509F638002A2DD3 /* CreateSudoViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9566E3D62509F638002A2DD3 /* CreateSudoViewControllerTests.swift */; };
 		95A92DB7286CFDD100D9FAA2 /* SudoEntitlementsClientMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A92DB6286CFDD100D9FAA2 /* SudoEntitlementsClientMock.swift */; };
 		95A92DB9286D5CE900D9FAA2 /* DataFactory+EntitlementsSDK.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A92DB8286D5CE900D9FAA2 /* DataFactory+EntitlementsSDK.swift */; };
 		95C0CDFE24A9A1570024BFBB /* SudoEmailClientSpy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95C0CDFD24A9A1570024BFBB /* SudoEmailClientSpy.swift */; };
 		95C0CE0024A9A6230024BFBB /* SudoEmailClientMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95C0CDFF24A9A6230024BFBB /* SudoEmailClientMock.swift */; };
-		95C0CE0224AAAECC0024BFBB /* XCTestCase+CustomAssertions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95C0CE0124AAAECC0024BFBB /* XCTestCase+CustomAssertions.swift */; };
 		95C0CE0424AAC8AB0024BFBB /* XCTestCase+Utility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95C0CE0324AAC8AB0024BFBB /* XCTestCase+Utility.swift */; };
 		95C0CE0624AAC90E0024BFBB /* XCTestCaseExpectation+Convenience.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95C0CE0524AAC90E0024BFBB /* XCTestCaseExpectation+Convenience.swift */; };
-		95C0CE0824AACE190024BFBB /* ReadEmailMessageViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95C0CE0724AACE190024BFBB /* ReadEmailMessageViewControllerTests.swift */; };
+		9C6B50E7AE4280465EE4A6C4 /* UpdateEmailAliasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20764CA5493D6737A05BA1B5 /* UpdateEmailAliasView.swift */; };
+		9DB10D9A977CB96132F4B81E /* AuthenticationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 521535BA5CDCC702BAD5CB59 /* AuthenticationView.swift */; };
+		9E8458C12EC29B6A5528795E /* ReadEmailMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF10DCADEDDB576CEAC19BB1 /* ReadEmailMessageView.swift */; };
 		9F4A78882E446B0C00F64B7D /* SubscriptionUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A78872E446B0C00F64B7D /* SubscriptionUtilities.swift */; };
 		9F528F042E444C0E00A77C5F /* SudoEmail in Frameworks */ = {isa = PBXBuildFile; productRef = 9F528F032E444C0E00A77C5F /* SudoEmail */; };
 		9F528F062E444C0E00A77C5F /* SudoEmailNotificationExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 9F528F052E444C0E00A77C5F /* SudoEmailNotificationExtension */; };
@@ -106,41 +91,45 @@
 		9F64D4162E45C37A005DDC55 /* SudoNotificationExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 9F64D4152E45C37A005DDC55 /* SudoNotificationExtension */; };
 		9F64D41B2E45D212005DDC55 /* SudoEmailNotificationExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 9F64D41A2E45D212005DDC55 /* SudoEmailNotificationExtension */; };
 		9F6821FB2E4981BB00D3D0F9 /* SudoKeyManager in Frameworks */ = {isa = PBXBuildFile; productRef = 9F6821FA2E4981BB00D3D0F9 /* SudoKeyManager */; };
-		9F97B79C2B73210000384FE7 /* BlockedAddressTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F97B79B2B73210000384FE7 /* BlockedAddressTableViewCell.swift */; };
-		9F97B79E2B732FA200384FE7 /* BlockedAddressTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9F97B79D2B732FA200384FE7 /* BlockedAddressTableViewCell.xib */; };
-		9FAAE9C72D2B417700687D4C /* UpdateCustomFolderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FAAE9C62D2B417700687D4C /* UpdateCustomFolderViewController.swift */; };
-		9FAAE9CA2D2B484D00687D4C /* UpdateCustomFolderInputData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FAAE9C92D2B484D00687D4C /* UpdateCustomFolderInputData.swift */; };
-		9FAAE9CC2D2B4E6800687D4C /* UpdateCustomFolderViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9FAAE9CB2D2B4E6700687D4C /* UpdateCustomFolderViewController.xib */; };
-		9FF172972D265CDD00C3BFF8 /* CreateCustomFolderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FF172962D265CDD00C3BFF8 /* CreateCustomFolderViewController.swift */; };
-		9FF1729D2D273D6800C3BFF8 /* CreateCustomFolderViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9FF1729C2D273D6800C3BFF8 /* CreateCustomFolderViewController.xib */; };
+		A1C9CEFFB7E5C8DBDDEC8FAD /* EmailExampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF9386C59D847221B8FA9320 /* EmailExampleApp.swift */; };
+		A31C02FEBAACBF82FD1F1206 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DEBE2C9063F88827B6A4B1B /* ShareSheet.swift */; };
+		A95F5447783B178054D30C83 /* UIApplication+PresentationAnchor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B09512F49BE8CED0AAD015F /* UIApplication+PresentationAnchor.swift */; };
 		AB5B9DB3240EC5D100E4E5D8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5B9DB2240EC5D100E4E5D8 /* AppDelegate.swift */; };
-		AB5B9DBA240EC5D100E4E5D8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AB5B9DB8240EC5D100E4E5D8 /* Main.storyboard */; };
 		AB5B9DBC240EC5D300E4E5D8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB5B9DBB240EC5D300E4E5D8 /* Assets.xcassets */; };
-		AB5B9DBF240EC5D300E4E5D8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AB5B9DBD240EC5D300E4E5D8 /* LaunchScreen.storyboard */; };
 		AB93CADA240EF6FB0065AF50 /* Authenticator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB93CAD2240EF6FB0065AF50 /* Authenticator.swift */; };
-		CF2571BF2444EB7B0053334E /* RegistrationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF2571BE2444EB7B0053334E /* RegistrationViewController.swift */; };
-		CF2571C12444EBB80053334E /* SudoListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF2571C02444EBB80053334E /* SudoListViewController.swift */; };
-		CF2571C32444EC0B0053334E /* CreateSudoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF2571C22444EC0B0053334E /* CreateSudoViewController.swift */; };
-		CF2571D2245109BF0053334E /* UIViewController+AlertPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF2571D1245109BF0053334E /* UIViewController+AlertPresentation.swift */; };
-		EM0001012E5A000000000001 /* EmailAliasListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM0001002E5A000000000001 /* EmailAliasListViewController.swift */; };
-		EM0001032E5A000000000002 /* EmailAliasListViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = EM0001020E5A000000000002 /* EmailAliasListViewController.xib */; };
-		EM0002012E5A000000000003 /* CreateEmailAliasViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM0002002E5A000000000003 /* CreateEmailAliasViewController.swift */; };
-		EM0002032E5A000000000004 /* CreateEmailAliasViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = EM0002020E5A000000000004 /* CreateEmailAliasViewController.xib */; };
-		EM0003012E5A000000000005 /* UpdateEmailAliasViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM0003002E5A000000000005 /* UpdateEmailAliasViewController.swift */; };
-		EM0003032E5A000000000006 /* UpdateEmailAliasViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = EM0003020E5A000000000006 /* UpdateEmailAliasViewController.xib */; };
+		B34D4EA79CF687AF5464644A /* SudoDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE577599D2FBEE676D9DE981 /* SudoDetailViewModel.swift */; };
+		B45CBCBF76289EA2C7B01EB3 /* CreateEmailAliasViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB1C7055CA1EDF5E653BA7C0 /* CreateEmailAliasViewModel.swift */; };
+		B98D0D94072E5069239A2A49 /* EmailKeyMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86C8F22E9DA4B4EFD543AD64 /* EmailKeyMode.swift */; };
+		B9E935DDF467528C0160219F /* HomeViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A393BFBD15B864CCE7F8CF /* HomeViewModelTests.swift */; };
+		BCA77EE4AC91BEBE51001073 /* EmailAddressSettingsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F407276DB03B3B660B2D2766 /* EmailAddressSettingsViewModelTests.swift */; };
+		BE0E45896DFE880B905E789B /* CreateEmailAddressViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCF51F3CFBE918FAF919A3D3 /* CreateEmailAddressViewModel.swift */; };
+		BECB9384EF20CCF910F8844A /* AppStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A340489D792007B8D710ED42 /* AppStateTests.swift */; };
+		C1FE482D53A080CDE2CECD70 /* EmailAddressSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBA64EF1BF4242091D7625FE /* EmailAddressSettingsView.swift */; };
+		C60CC76F3125CE7A8AB7CC84 /* EmailMessageListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3A4FB33DF0D5426DFF624A /* EmailMessageListViewModelTests.swift */; };
+		C874D45030F166FC7823EC2F /* CreateSudoViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D56B92936B027A2316FBDB5B /* CreateSudoViewModelTests.swift */; };
+		C953AA3B254CD3CA3957588D /* EmailMessageListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D71BC76A59878B99EA376F8 /* EmailMessageListView.swift */; };
+		C95514CCE3267E0A392CA1E8 /* EmailMessageListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D560CBF2263A43F40EFF8E16 /* EmailMessageListViewModel.swift */; };
+		CA14F43AD0B8BC3A492DEB08 /* CustomFolderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8D510CB93467BA330F47E06 /* CustomFolderView.swift */; };
+		CE3BDC79D6B9255AA4D1BCEE /* UpdateEmailAliasViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77298366BA09518C87B53C59 /* UpdateEmailAliasViewModelTests.swift */; };
+		CFFD0C00F6C9D3F60F8E2B1E /* CreateEmailAddressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C93B05EB3235D1F26FE31EC /* CreateEmailAddressView.swift */; };
+		D2CF485F8E9843F22C0DFA36 /* CustomFolderViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 374D3CA64300E185C233D919 /* CustomFolderViewModelTests.swift */; };
+		D43C023128A801367F68C2A3 /* SendEmailMessageViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCD3DE0F5283325FE599CDD5 /* SendEmailMessageViewModelTests.swift */; };
+		D5763A00EB97D4DF1A5D0658 /* MessageDateFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BBDAA2B3B7D9804D492205D /* MessageDateFormatterTests.swift */; };
+		D58BE6C1B01596E93FD0AED3 /* EditSudoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 193E1B9BA0D76B4D094CCD72 /* EditSudoViewModel.swift */; };
+		D8A79C22B19B54CD0BBDC6EA /* AuthenticationStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4F6C818882CFBA1746B7143 /* AuthenticationStrategy.swift */; };
+		DB7AE1A193C6D701C1778033 /* ReadEmailMessageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7CECA54FD59330577EF022C /* ReadEmailMessageViewModel.swift */; };
+		DE82143B2A0BBCE62A6ABEFA /* KeyBackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 352D6CC19C121D86467599B2 /* KeyBackupService.swift */; };
+		E9D437FFFAE6636AC42E783C /* EntitlementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F652C8957843FBF321E2B2B0 /* EntitlementsView.swift */; };
+		EC14ED8A9A08D5A30F13961F /* SendEmailMessageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9459C14CD28DFC44CDDE3699 /* SendEmailMessageViewModel.swift */; };
+		ED0BDF9CB63DF48610D47FB0 /* CreateEmailAliasViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E49278C61164EF038318AC9 /* CreateEmailAliasViewModelTests.swift */; };
 		EM0004012E5A000000000007 /* EmailValidation.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM0004002E5A000000000007 /* EmailValidation.swift */; };
-		EM0005012E5A000000000008 /* AliasListFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM0005002E5A000000000008 /* AliasListFilter.swift */; };
-		EM0006012E5A000000000009 /* AliasStatusColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM0006002E5A000000000009 /* AliasStatusColor.swift */; };
-		EM0007012E5A00000000000A /* AliasTypeSegment.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM0007002E5A00000000000A /* AliasTypeSegment.swift */; };
 		EM0008012E5A00000000000B /* SwipeActionResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM0008002E5A00000000000B /* SwipeActionResolver.swift */; };
 		EM0009012E5A00000000000C /* VerificationCodeValidation.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM0009002E5A00000000000C /* VerificationCodeValidation.swift */; };
 		EM00T1012E5A00000000000D /* EmailValidationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM00T1002E5A00000000000D /* EmailValidationTests.swift */; };
-		EM00T2012E5A00000000000E /* AliasListFilterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM00T2002E5A00000000000E /* AliasListFilterTests.swift */; };
 		EM00T3012E5A00000000000F /* SwipeActionResolverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM00T3002E5A00000000000F /* SwipeActionResolverTests.swift */; };
 		EM00T4012E5A000000000010 /* VerificationCodeValidationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM00T4002E5A000000000010 /* VerificationCodeValidationTests.swift */; };
-		EM01CM012E5B000000000002 /* CreateEmailAliasViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM01CM022E5B000000000002 /* CreateEmailAliasViewControllerTests.swift */; };
-		EM01ML012E5B000000000001 /* EmailAliasListViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM01ML022E5B000000000001 /* EmailAliasListViewControllerTests.swift */; };
-		EM01UM012E5B000000000003 /* UpdateEmailAliasViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EM01UM022E5B000000000003 /* UpdateEmailAliasViewControllerTests.swift */; };
+		F3D47D85643F6D2DB628ACE6 /* CreateSudoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1958212D2927EC36C556C14D /* CreateSudoViewModel.swift */; };
+		FA33E565B6465A6D75676177 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37FB59F398C9617B5352FBE6 /* AppState.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -182,15 +171,28 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		0CB349EB2C40B3C800C31065 /* ImagePickerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePickerViewController.swift; sourceTree = "<group>"; };
-		511C50702BE0ACC5006A377E /* UIView+Clickable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Clickable.swift"; sourceTree = "<group>"; };
-		511C50732BE0B99E006A377E /* EmailAttachmentsListController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailAttachmentsListController.swift; sourceTree = "<group>"; };
-		511C50762BE14BF1006A377E /* UIImage+ToAttributedString.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIImage+ToAttributedString.swift"; sourceTree = "<group>"; };
+		0DEBE2C9063F88827B6A4B1B /* ShareSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		10947CA4A1DA3CED4EE34B5A /* CreateSudoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreateSudoView.swift; sourceTree = "<group>"; };
+		193E1B9BA0D76B4D094CCD72 /* EditSudoViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditSudoViewModel.swift; sourceTree = "<group>"; };
+		1958212D2927EC36C556C14D /* CreateSudoViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreateSudoViewModel.swift; sourceTree = "<group>"; };
+		1C93B05EB3235D1F26FE31EC /* CreateEmailAddressView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreateEmailAddressView.swift; sourceTree = "<group>"; };
+		1D71BC76A59878B99EA376F8 /* EmailMessageListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmailMessageListView.swift; sourceTree = "<group>"; };
+		20764CA5493D6737A05BA1B5 /* UpdateEmailAliasView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UpdateEmailAliasView.swift; sourceTree = "<group>"; };
+		352D6CC19C121D86467599B2 /* KeyBackupService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyBackupService.swift; sourceTree = "<group>"; };
+		36037A3620E037017B65D6C6 /* ReadEmailMessageViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReadEmailMessageViewModelTests.swift; sourceTree = "<group>"; };
+		374D3CA64300E185C233D919 /* CustomFolderViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomFolderViewModelTests.swift; sourceTree = "<group>"; };
+		37FB59F398C9617B5352FBE6 /* AppState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		3C3A4FB33DF0D5426DFF624A /* EmailMessageListViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmailMessageListViewModelTests.swift; sourceTree = "<group>"; };
+		3D44004DA90C30B863EBCE67 /* SudoLogging+Extension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "SudoLogging+Extension.swift"; sourceTree = "<group>"; };
+		40CCDE8F31C8F761865DB5B2 /* UpdateEmailAliasViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UpdateEmailAliasViewModel.swift; sourceTree = "<group>"; };
 		519213572B59F909005E723B /* register_key.private */ = {isa = PBXFileReference; lastKnownFileType = text; name = register_key.private; path = config/register_key.private; sourceTree = "<group>"; };
 		519213582B59F909005E723B /* sudoplatformconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = sudoplatformconfig.json; path = config/sudoplatformconfig.json; sourceTree = "<group>"; };
 		519213592B59F90A005E723B /* register_key.id */ = {isa = PBXFileReference; lastKnownFileType = text; name = register_key.id; path = config/register_key.id; sourceTree = "<group>"; };
 		51B8E15F2BD88877000366F4 /* anonyome.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = anonyome.png; sourceTree = "<group>"; };
-		51B8E1612BD8B1D4000366F4 /* FilePickerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilePickerViewController.swift; sourceTree = "<group>"; };
+		521535BA5CDCC702BAD5CB59 /* AuthenticationView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuthenticationView.swift; sourceTree = "<group>"; };
+		562AB1829B9979AA1C9435C3 /* KeyImportExportViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyImportExportViewModel.swift; sourceTree = "<group>"; };
+		5BC632F081F351A819ED30BE /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		5CB327B85C92B573297C717C /* UserDetailsViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserDetailsViewModel.swift; sourceTree = "<group>"; };
 		5D22F42D2C1AA78200AE54C9 /* SudoNotificationClientMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudoNotificationClientMock.swift; sourceTree = "<group>"; };
 		5D22F4312C1AAD6A00AE54C9 /* Data+Print.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Data+Print.swift"; sourceTree = "<group>"; };
 		5D22F4332C1AAE9D00AE54C9 /* AppDelegate+UNUserNotificationCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate+UNUserNotificationCenter.swift"; sourceTree = "<group>"; };
@@ -202,44 +204,25 @@
 		5D86DB212C1269450061BF58 /* EmailExampleNotificationServiceExtensionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EmailExampleNotificationServiceExtensionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5D86DB232C1269450061BF58 /* EmailExampleNotificationServiceExtensionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailExampleNotificationServiceExtensionTests.swift; sourceTree = "<group>"; };
 		5D86DB5A2C16A0300061BF58 /* EmailExample.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = EmailExample.entitlements; sourceTree = "<group>"; };
-		5DD45E2E2C29327F004E2979 /* EmailAddressSettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailAddressSettingsViewController.swift; sourceTree = "<group>"; };
-		5DD45E302C298210004E2979 /* EmailAddressSettingsViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = EmailAddressSettingsViewController.xib; sourceTree = "<group>"; };
-		67014B5824983E77008733E8 /* EmailMessageListViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = EmailMessageListViewController.xib; sourceTree = "<group>"; };
-		67014B5C24983FC6008733E8 /* EmailMessageListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailMessageListViewController.swift; sourceTree = "<group>"; };
-		67014B5F249AC360008733E8 /* EmailMessageTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = EmailMessageTableViewCell.xib; sourceTree = "<group>"; };
-		67014B61249AC482008733E8 /* EmailMessageTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailMessageTableViewCell.swift; sourceTree = "<group>"; };
+		60C32EA5BE96EC01DA31AF1D /* AuthenticationViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuthenticationViewModel.swift; sourceTree = "<group>"; };
+		6193BE5AFDBEC3F5E89B9BF8 /* CustomFolderViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomFolderViewModel.swift; sourceTree = "<group>"; };
+		631FDC956B4FC2CF2BB00CD4 /* CreateEmailAliasView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreateEmailAliasView.swift; sourceTree = "<group>"; };
+		63EAE3BA314D2A4C3C905A7E /* SessionMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SessionMonitor.swift; sourceTree = "<group>"; };
 		67014B63249ADBCD008733E8 /* Date+Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Formatting.swift"; sourceTree = "<group>"; };
 		67C8207B24A9ABC400E5D113 /* RFC822Util.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RFC822Util.swift; sourceTree = "<group>"; };
 		67C8207D24AAA1FA00E5D113 /* RFC822UtilTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RFC822UtilTest.swift; sourceTree = "<group>"; };
-		67C8207F24B2AEDD00E5D113 /* SendEmailMessageViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SendEmailMessageViewControllerTests.swift; sourceTree = "<group>"; };
-		8403255C24C5194A0049C403 /* LearnMoreViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnMoreViewTests.swift; sourceTree = "<group>"; };
+		69F1E4595BC1D3518DD15C76 /* SampleButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SampleButton.swift; sourceTree = "<group>"; };
+		6EE0315979BA332515CDA294 /* EmailMessageRowTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmailMessageRowTests.swift; sourceTree = "<group>"; };
+		77298366BA09518C87B53C59 /* UpdateEmailAliasViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UpdateEmailAliasViewModelTests.swift; sourceTree = "<group>"; };
+		794744B3947CF06550769197 /* SendEmailMessageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SendEmailMessageView.swift; sourceTree = "<group>"; };
+		7B09512F49BE8CED0AAD015F /* UIApplication+PresentationAnchor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "UIApplication+PresentationAnchor.swift"; sourceTree = "<group>"; };
 		8403255E24C51C000049C403 /* AuthenticatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticatorTests.swift; sourceTree = "<group>"; };
 		8403256024C51CB50049C403 /* KeyManagerMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyManagerMock.swift; sourceTree = "<group>"; };
 		8403256224C5213A0049C403 /* FileReadable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileReadable.swift; sourceTree = "<group>"; };
 		8403256424C5214B0049C403 /* FileReadableMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileReadableMock.swift; sourceTree = "<group>"; };
 		84077A28245A9053004186BE /* EmailExampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EmailExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		84077A2C245A9053004186BE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		840D86D0249315C8008E4BE5 /* EmailAddressListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailAddressListViewController.swift; sourceTree = "<group>"; };
-		840D86D1249315C8008E4BE5 /* EmailAddressListViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = EmailAddressListViewController.xib; sourceTree = "<group>"; };
-		840D86D724932C8A008E4BE5 /* CreateEmailAddressViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateEmailAddressViewController.swift; sourceTree = "<group>"; };
-		840D86D824932C8A008E4BE5 /* CreateEmailAddressViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CreateEmailAddressViewController.xib; sourceTree = "<group>"; };
-		8412525D2533D7A100C98ED3 /* InputFormTableViewCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = InputFormTableViewCell.xib; sourceTree = "<group>"; };
-		8412525E2533D7A100C98ED3 /* InputFormTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = InputFormTableViewCell.swift; sourceTree = "<group>"; };
-		8428891A249AE3EB00D39E6C /* ReadEmailMessageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadEmailMessageViewController.swift; sourceTree = "<group>"; };
-		8428891B249AE3EB00D39E6C /* ReadEmailMessageViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ReadEmailMessageViewController.xib; sourceTree = "<group>"; };
-		8428891E249AE44F00D39E6C /* SendEmailMessageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SendEmailMessageViewController.swift; sourceTree = "<group>"; };
-		8428891F249AE44F00D39E6C /* SendEmailMessageViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SendEmailMessageViewController.xib; sourceTree = "<group>"; };
-		84309D3E2463DC7600F48ECC /* UIView+NibLoadable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+NibLoadable.swift"; sourceTree = "<group>"; };
-		84309D5E2463FFEC00F48ECC /* LearnMoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnMoreView.swift; sourceTree = "<group>"; };
-		84309D602463FFF900F48ECC /* LearnMoreView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LearnMoreView.xib; sourceTree = "<group>"; };
-		8440400C245AB56D00B2EBF2 /* CreateSudoViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CreateSudoViewController.xib; sourceTree = "<group>"; };
-		845A8B32247204E600FAFB42 /* ActivityAlertViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityAlertViewController.swift; sourceTree = "<group>"; };
-		845A8B33247204E600FAFB42 /* ActivityAlertViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ActivityAlertViewController.xib; sourceTree = "<group>"; };
-		8470A692245B7DC900575C26 /* RegistrationViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = RegistrationViewController.xib; sourceTree = "<group>"; };
 		8470C8ED245ACCB400439F92 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
-		8470C8F0245AD0E200439F92 /* MainMenuViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuViewController.swift; sourceTree = "<group>"; };
-		8470C8F1245AD0E200439F92 /* MainMenuViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MainMenuViewController.xib; sourceTree = "<group>"; };
-		8470C8F4245AD55700439F92 /* SudoListViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SudoListViewController.xib; sourceTree = "<group>"; };
 		84770AC024C9008E00FC8C8D /* ComplexBase64Email.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ComplexBase64Email.txt; sourceTree = "<group>"; };
 		84770AC224C9020200FC8C8D /* DataFactory+TestData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DataFactory+TestData.swift"; sourceTree = "<group>"; };
 		84770AC424C9072A00FC8C8D /* ComplexDataEmail.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ComplexDataEmail.txt; sourceTree = "<group>"; };
@@ -248,74 +231,67 @@
 		847EF2BF24BE790C00423B74 /* EmailMessage+CreatedDescendingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EmailMessage+CreatedDescendingTests.swift"; sourceTree = "<group>"; };
 		847EF2C124BE796F00423B74 /* DataFactoryNamespace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataFactoryNamespace.swift; sourceTree = "<group>"; };
 		847EF2C324BE799000423B74 /* DataFactory+EmailSDK.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DataFactory+EmailSDK.swift"; sourceTree = "<group>"; };
-		847EF2CA24BFE49500423B74 /* DateLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateLabel.swift; sourceTree = "<group>"; };
-		847EF2CF24BFE5EB00423B74 /* DateLabelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateLabelTests.swift; sourceTree = "<group>"; };
 		848314E924B7E564004E89EA /* AuthenticatorMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticatorMock.swift; sourceTree = "<group>"; };
 		848314EB24B7E7E2004E89EA /* AppDelegate+IsUnitTestRunning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate+IsUnitTestRunning.swift"; sourceTree = "<group>"; };
 		8483150A24B82113004E89EA /* UITableViewMockSpy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITableViewMockSpy.swift; sourceTree = "<group>"; };
 		8483150C24B82BC7004E89EA /* UITableViewCellMockSpy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITableViewCellMockSpy.swift; sourceTree = "<group>"; };
-		8483151024B84ABF004E89EA /* EmailMessageTableViewCellTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailMessageTableViewCellTests.swift; sourceTree = "<group>"; };
 		8483152124BC3B11004E89EA /* AnyError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnyError.swift; sourceTree = "<group>"; };
-		84A4560A24B59916002DBF0D /* EmailMessageListViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailMessageListViewControllerTests.swift; sourceTree = "<group>"; };
-		84EC6CAB24C1652B008FDED4 /* BodyTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyTableViewCell.swift; sourceTree = "<group>"; };
-		84EC6CAC24C1652B008FDED4 /* BodyTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = BodyTableViewCell.xib; sourceTree = "<group>"; };
-		84EC6CAF24C169E3008FDED4 /* HeaderTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeaderTableViewCell.swift; sourceTree = "<group>"; };
-		84EC6CB024C169E3008FDED4 /* HeaderTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = HeaderTableViewCell.xib; sourceTree = "<group>"; };
-		9538907F2963F6E100EE81EA /* FolderSwitcherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderSwitcherView.swift; sourceTree = "<group>"; };
+		869CA2BA3D797B87013E5690 /* EditSudoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditSudoView.swift; sourceTree = "<group>"; };
+		86C8F22E9DA4B4EFD543AD64 /* EmailKeyMode.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmailKeyMode.swift; sourceTree = "<group>"; };
+		883F3B8E53877B42758627D9 /* KeyBackup.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyBackup.swift; sourceTree = "<group>"; };
+		8E49278C61164EF038318AC9 /* CreateEmailAliasViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreateEmailAliasViewModelTests.swift; sourceTree = "<group>"; };
+		9135CF846B79FEC764FED9E5 /* MessageDateFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MessageDateFormatter.swift; sourceTree = "<group>"; };
+		9459C14CD28DFC44CDDE3699 /* SendEmailMessageViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SendEmailMessageViewModel.swift; sourceTree = "<group>"; };
 		9557447724A42AFE0057A845 /* SendEmailInputData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SendEmailInputData.swift; sourceTree = "<group>"; };
-		9557447D24A5C0320057A845 /* RegistrationViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationViewControllerTests.swift; sourceTree = "<group>"; };
 		9557448024A5C1120057A845 /* EmailExampleTestUtility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailExampleTestUtility.swift; sourceTree = "<group>"; };
 		9557448324A5C2BD0057A845 /* SudoProfilesClientMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudoProfilesClientMock.swift; sourceTree = "<group>"; };
-		9566E3CC2505E8E2002A2DD3 /* CreateEmailAddressViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateEmailAddressViewControllerTests.swift; sourceTree = "<group>"; };
-		9566E3CF25084FB9002A2DD3 /* EmailAddressListViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailAddressListViewControllerTests.swift; sourceTree = "<group>"; };
-		9566E3D32509ABFD002A2DD3 /* SudoListViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudoListViewControllerTests.swift; sourceTree = "<group>"; };
-		9566E3D62509F638002A2DD3 /* CreateSudoViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateSudoViewControllerTests.swift; sourceTree = "<group>"; };
 		95A92DB6286CFDD100D9FAA2 /* SudoEntitlementsClientMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudoEntitlementsClientMock.swift; sourceTree = "<group>"; };
 		95A92DB8286D5CE900D9FAA2 /* DataFactory+EntitlementsSDK.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DataFactory+EntitlementsSDK.swift"; sourceTree = "<group>"; };
 		95C0CDFD24A9A1570024BFBB /* SudoEmailClientSpy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudoEmailClientSpy.swift; sourceTree = "<group>"; };
 		95C0CDFF24A9A6230024BFBB /* SudoEmailClientMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudoEmailClientMock.swift; sourceTree = "<group>"; };
-		95C0CE0124AAAECC0024BFBB /* XCTestCase+CustomAssertions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCTestCase+CustomAssertions.swift"; sourceTree = "<group>"; };
 		95C0CE0324AAC8AB0024BFBB /* XCTestCase+Utility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCTestCase+Utility.swift"; sourceTree = "<group>"; };
 		95C0CE0524AAC90E0024BFBB /* XCTestCaseExpectation+Convenience.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCTestCaseExpectation+Convenience.swift"; sourceTree = "<group>"; };
-		95C0CE0724AACE190024BFBB /* ReadEmailMessageViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadEmailMessageViewControllerTests.swift; sourceTree = "<group>"; };
+		9B2496EB629E6E0FA709DB77 /* EntitlementsViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EntitlementsViewModel.swift; sourceTree = "<group>"; };
+		9BBDAA2B3B7D9804D492205D /* MessageDateFormatterTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MessageDateFormatterTests.swift; sourceTree = "<group>"; };
 		9F4A78872E446B0C00F64B7D /* SubscriptionUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionUtilities.swift; sourceTree = "<group>"; };
-		9F97B79B2B73210000384FE7 /* BlockedAddressTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockedAddressTableViewCell.swift; sourceTree = "<group>"; };
-		9F97B79D2B732FA200384FE7 /* BlockedAddressTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = BlockedAddressTableViewCell.xib; sourceTree = "<group>"; };
-		9FAAE9C62D2B417700687D4C /* UpdateCustomFolderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateCustomFolderViewController.swift; sourceTree = "<group>"; };
-		9FAAE9C92D2B484D00687D4C /* UpdateCustomFolderInputData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateCustomFolderInputData.swift; sourceTree = "<group>"; };
-		9FAAE9CB2D2B4E6700687D4C /* UpdateCustomFolderViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = UpdateCustomFolderViewController.xib; sourceTree = "<group>"; };
-		9FF172962D265CDD00C3BFF8 /* CreateCustomFolderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateCustomFolderViewController.swift; sourceTree = "<group>"; };
-		9FF1729C2D273D6800C3BFF8 /* CreateCustomFolderViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CreateCustomFolderViewController.xib; sourceTree = "<group>"; };
+		A340489D792007B8D710ED42 /* AppStateTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppStateTests.swift; sourceTree = "<group>"; };
+		A4B77369482538DFD6FE0AFA /* SudoDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SudoDetailView.swift; sourceTree = "<group>"; };
+		A5A393BFBD15B864CCE7F8CF /* HomeViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeViewModelTests.swift; sourceTree = "<group>"; };
 		AB5B9DAF240EC5D100E4E5D8 /* EmailExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EmailExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AB5B9DB2240EC5D100E4E5D8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		AB5B9DB9240EC5D100E4E5D8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		AB5B9DBB240EC5D300E4E5D8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		AB5B9DBE240EC5D300E4E5D8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		AB5B9DC0240EC5D300E4E5D8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AB93CAD2240EF6FB0065AF50 /* Authenticator.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Authenticator.swift; sourceTree = "<group>"; };
-		CF2571BE2444EB7B0053334E /* RegistrationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationViewController.swift; sourceTree = "<group>"; };
-		CF2571C02444EBB80053334E /* SudoListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudoListViewController.swift; sourceTree = "<group>"; };
-		CF2571C22444EC0B0053334E /* CreateSudoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateSudoViewController.swift; sourceTree = "<group>"; };
-		CF2571D1245109BF0053334E /* UIViewController+AlertPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+AlertPresentation.swift"; sourceTree = "<group>"; };
-		EM0001002E5A000000000001 /* EmailAliasListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailAliasListViewController.swift; sourceTree = "<group>"; };
-		EM0001020E5A000000000002 /* EmailAliasListViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = EmailAliasListViewController.xib; sourceTree = "<group>"; };
-		EM0002002E5A000000000003 /* CreateEmailAliasViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateEmailAliasViewController.swift; sourceTree = "<group>"; };
-		EM0002020E5A000000000004 /* CreateEmailAliasViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CreateEmailAliasViewController.xib; sourceTree = "<group>"; };
-		EM0003002E5A000000000005 /* UpdateEmailAliasViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateEmailAliasViewController.swift; sourceTree = "<group>"; };
-		EM0003020E5A000000000006 /* UpdateEmailAliasViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = UpdateEmailAliasViewController.xib; sourceTree = "<group>"; };
+		AE577599D2FBEE676D9DE981 /* SudoDetailViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SudoDetailViewModel.swift; sourceTree = "<group>"; };
+		AEFE23F716DC3A60E4B262A3 /* KeyImportExportView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyImportExportView.swift; sourceTree = "<group>"; };
+		B54062AC66154F23420E6343 /* UserDetailsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserDetailsView.swift; sourceTree = "<group>"; };
+		B7CECA54FD59330577EF022C /* ReadEmailMessageViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReadEmailMessageViewModel.swift; sourceTree = "<group>"; };
+		BAECF8C8F0BA4CFF1ADE9F20 /* HomeViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		BB818C009DFF7B091577C82A /* KeyNamespaces.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyNamespaces.swift; sourceTree = "<group>"; };
+		BCD3DE0F5283325FE599CDD5 /* SendEmailMessageViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SendEmailMessageViewModelTests.swift; sourceTree = "<group>"; };
+		C01941E1660B9EBB8F06A94F /* SudoDetailViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SudoDetailViewModelTests.swift; sourceTree = "<group>"; };
+		C15F96947CF35082A49D1712 /* Router.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
+		C4F6C818882CFBA1746B7143 /* AuthenticationStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuthenticationStrategy.swift; sourceTree = "<group>"; };
+		CCF51F3CFBE918FAF919A3D3 /* CreateEmailAddressViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreateEmailAddressViewModel.swift; sourceTree = "<group>"; };
+		CF10DCADEDDB576CEAC19BB1 /* ReadEmailMessageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReadEmailMessageView.swift; sourceTree = "<group>"; };
+		CF9386C59D847221B8FA9320 /* EmailExampleApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmailExampleApp.swift; sourceTree = "<group>"; };
+		D02839D34A9E81B420800252 /* EmailAddressSettingsViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmailAddressSettingsViewModel.swift; sourceTree = "<group>"; };
+		D54A3D73FD3AF2CA876ADCC6 /* KeyBackupPasswordView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyBackupPasswordView.swift; sourceTree = "<group>"; };
+		D560CBF2263A43F40EFF8E16 /* EmailMessageListViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmailMessageListViewModel.swift; sourceTree = "<group>"; };
+		D56B92936B027A2316FBDB5B /* CreateSudoViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreateSudoViewModelTests.swift; sourceTree = "<group>"; };
+		D9512648619584B185C96E91 /* Toast.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Toast.swift; sourceTree = "<group>"; };
+		DB1C7055CA1EDF5E653BA7C0 /* CreateEmailAliasViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreateEmailAliasViewModel.swift; sourceTree = "<group>"; };
+		DBA64EF1BF4242091D7625FE /* EmailAddressSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmailAddressSettingsView.swift; sourceTree = "<group>"; };
+		E7D1EA7D7AB320A79214B510 /* CreateEmailAddressViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreateEmailAddressViewModelTests.swift; sourceTree = "<group>"; };
+		E8D510CB93467BA330F47E06 /* CustomFolderView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomFolderView.swift; sourceTree = "<group>"; };
 		EM0004002E5A000000000007 /* EmailValidation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailValidation.swift; sourceTree = "<group>"; };
-		EM0005002E5A000000000008 /* AliasListFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AliasListFilter.swift; sourceTree = "<group>"; };
-		EM0006002E5A000000000009 /* AliasStatusColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AliasStatusColor.swift; sourceTree = "<group>"; };
-		EM0007002E5A00000000000A /* AliasTypeSegment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AliasTypeSegment.swift; sourceTree = "<group>"; };
 		EM0008002E5A00000000000B /* SwipeActionResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeActionResolver.swift; sourceTree = "<group>"; };
 		EM0009002E5A00000000000C /* VerificationCodeValidation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerificationCodeValidation.swift; sourceTree = "<group>"; };
 		EM00T1002E5A00000000000D /* EmailValidationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailValidationTests.swift; sourceTree = "<group>"; };
-		EM00T2002E5A00000000000E /* AliasListFilterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AliasListFilterTests.swift; sourceTree = "<group>"; };
 		EM00T3002E5A00000000000F /* SwipeActionResolverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeActionResolverTests.swift; sourceTree = "<group>"; };
 		EM00T4002E5A000000000010 /* VerificationCodeValidationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerificationCodeValidationTests.swift; sourceTree = "<group>"; };
-		EM01CM022E5B000000000002 /* CreateEmailAliasViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateEmailAliasViewControllerTests.swift; sourceTree = "<group>"; };
-		EM01ML022E5B000000000001 /* EmailAliasListViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailAliasListViewControllerTests.swift; sourceTree = "<group>"; };
-		EM01UM022E5B000000000003 /* UpdateEmailAliasViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateEmailAliasViewControllerTests.swift; sourceTree = "<group>"; };
+		F407276DB03B3B660B2D2766 /* EmailAddressSettingsViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmailAddressSettingsViewModelTests.swift; sourceTree = "<group>"; };
+		F652C8957843FBF321E2B2B0 /* EntitlementsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EntitlementsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -359,6 +335,42 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		02F5DD4A60E4C0EF5A1DBD3E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BB818C009DFF7B091577C82A /* KeyNamespaces.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		2C30054116F70BE85D664E2E /* EmailAddressSettings */ = {
+			isa = PBXGroup;
+			children = (
+				F407276DB03B3B660B2D2766 /* EmailAddressSettingsViewModelTests.swift */,
+			);
+			path = EmailAddressSettings;
+			sourceTree = "<group>";
+		};
+		3FB5AF9D4DCE95715D037CD6 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				69F1E4595BC1D3518DD15C76 /* SampleButton.swift */,
+				0DEBE2C9063F88827B6A4B1B /* ShareSheet.swift */,
+				D9512648619584B185C96E91 /* Toast.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		55680375D434F39C2F34F175 /* Entitlements */ = {
+			isa = PBXGroup;
+			children = (
+				F652C8957843FBF321E2B2B0 /* EntitlementsView.swift */,
+				9B2496EB629E6E0FA709DB77 /* EntitlementsViewModel.swift */,
+			);
+			path = Entitlements;
+			sourceTree = "<group>";
+		};
 		5D327CBC2C321D760010D1BA /* Mocks */ = {
 			isa = PBXGroup;
 			children = (
@@ -404,10 +416,27 @@
 		5DD45E2D2C292F78004E2979 /* EmailAddressSettings */ = {
 			isa = PBXGroup;
 			children = (
-				5DD45E2E2C29327F004E2979 /* EmailAddressSettingsViewController.swift */,
-				5DD45E302C298210004E2979 /* EmailAddressSettingsViewController.xib */,
+				DBA64EF1BF4242091D7625FE /* EmailAddressSettingsView.swift */,
+				D02839D34A9E81B420800252 /* EmailAddressSettingsViewModel.swift */,
 			);
 			path = EmailAddressSettings;
+			sourceTree = "<group>";
+		};
+		5F6BCE499B7936B2952B4FA0 /* SudoDetail */ = {
+			isa = PBXGroup;
+			children = (
+				C01941E1660B9EBB8F06A94F /* SudoDetailViewModelTests.swift */,
+			);
+			path = SudoDetail;
+			sourceTree = "<group>";
+		};
+		635687BF04B3249F41963D9A /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				5BC632F081F351A819ED30BE /* HomeView.swift */,
+				BAECF8C8F0BA4CFF1ADE9F20 /* HomeViewModel.swift */,
+			);
+			path = Home;
 			sourceTree = "<group>";
 		};
 		67014B5524983DFD008733E8 /* Email Messages */ = {
@@ -424,12 +453,9 @@
 		67014B5624983E0F008733E8 /* SendEmailMessage */ = {
 			isa = PBXGroup;
 			children = (
-				84EC6CA324C15C70008FDED4 /* UI */,
-				51B8E1612BD8B1D4000366F4 /* FilePickerViewController.swift */,
-				0CB349EB2C40B3C800C31065 /* ImagePickerViewController.swift */,
 				9557447724A42AFE0057A845 /* SendEmailInputData.swift */,
-				8428891E249AE44F00D39E6C /* SendEmailMessageViewController.swift */,
-				8428891F249AE44F00D39E6C /* SendEmailMessageViewController.xib */,
+				794744B3947CF06550769197 /* SendEmailMessageView.swift */,
+				9459C14CD28DFC44CDDE3699 /* SendEmailMessageViewModel.swift */,
 			);
 			path = SendEmailMessage;
 			sourceTree = "<group>";
@@ -438,9 +464,8 @@
 			isa = PBXGroup;
 			children = (
 				9FAAE9C82D2B481900687D4C /* CustomFolders */,
-				8483150E24B84A24004E89EA /* UI */,
-				67014B5C24983FC6008733E8 /* EmailMessageListViewController.swift */,
-				67014B5824983E77008733E8 /* EmailMessageListViewController.xib */,
+				1D71BC76A59878B99EA376F8 /* EmailMessageListView.swift */,
+				D560CBF2263A43F40EFF8E16 /* EmailMessageListViewModel.swift */,
 			);
 			path = EmailMessageList;
 			sourceTree = "<group>";
@@ -448,18 +473,10 @@
 		67014B5E249871B3008733E8 /* ReadEmailMessage */ = {
 			isa = PBXGroup;
 			children = (
-				8428891A249AE3EB00D39E6C /* ReadEmailMessageViewController.swift */,
-				8428891B249AE3EB00D39E6C /* ReadEmailMessageViewController.xib */,
+				CF10DCADEDDB576CEAC19BB1 /* ReadEmailMessageView.swift */,
+				B7CECA54FD59330577EF022C /* ReadEmailMessageViewModel.swift */,
 			);
 			path = ReadEmailMessage;
-			sourceTree = "<group>";
-		};
-		8403255B24C519360049C403 /* LearnMoreView */ = {
-			isa = PBXGroup;
-			children = (
-				8403255C24C5194A0049C403 /* LearnMoreViewTests.swift */,
-			);
-			path = LearnMoreView;
 			sourceTree = "<group>";
 		};
 		84077A29245A9053004186BE /* EmailExampleTests */ = {
@@ -481,10 +498,7 @@
 				5D22F4312C1AAD6A00AE54C9 /* Data+Print.swift */,
 				67014B63249ADBCD008733E8 /* Date+Formatting.swift */,
 				847EF2BC24BE77B400423B74 /* EmailMessage+CreatedDescending.swift */,
-				511C50762BE14BF1006A377E /* UIImage+ToAttributedString.swift */,
-				511C50702BE0ACC5006A377E /* UIView+Clickable.swift */,
-				84309D3E2463DC7600F48ECC /* UIView+NibLoadable.swift */,
-				CF2571D1245109BF0053334E /* UIViewController+AlertPresentation.swift */,
+				7B09512F49BE8CED0AAD015F /* UIApplication+PresentationAnchor.swift */,
 			);
 			path = Extensions;
 			sourceTree = "<group>";
@@ -492,12 +506,15 @@
 		84077A37245AA9E4004186BE /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				8AB97AF3E08999B978EABE98 /* Authentication */,
 				840D86CE249312E2008E4BE5 /* Email Addresses */,
 				EM000G002E5A000000000010 /* Email Aliases */,
 				67014B5524983DFD008733E8 /* Email Messages */,
-				8470C8EF245AD0C600439F92 /* Main Menu */,
-				84403FDA245AAF5C00B2EBF2 /* Registration */,
+				55680375D434F39C2F34F175 /* Entitlements */,
+				635687BF04B3249F41963D9A /* Home */,
+				C0913CA14DE8F3987FCB8CCB /* KeyImportExport */,
 				84403FE7245AAFEF00B2EBF2 /* Sudos */,
+				CFBD0AF1DE6DE6CB6A9E56B0 /* UserDetails */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -505,14 +522,18 @@
 		84077A38245AAABA004186BE /* Utilities */ = {
 			isa = PBXGroup;
 			children = (
-				EM0005002E5A000000000008 /* AliasListFilter.swift */,
-				EM0006002E5A000000000009 /* AliasStatusColor.swift */,
-				EM0007002E5A00000000000A /* AliasTypeSegment.swift */,
+				C4F6C818882CFBA1746B7143 /* AuthenticationStrategy.swift */,
 				AB93CAD2240EF6FB0065AF50 /* Authenticator.swift */,
+				86C8F22E9DA4B4EFD543AD64 /* EmailKeyMode.swift */,
 				EM0004002E5A000000000007 /* EmailValidation.swift */,
 				8403256224C5213A0049C403 /* FileReadable.swift */,
+				883F3B8E53877B42758627D9 /* KeyBackup.swift */,
+				352D6CC19C121D86467599B2 /* KeyBackupService.swift */,
+				9135CF846B79FEC764FED9E5 /* MessageDateFormatter.swift */,
 				67C8207B24A9ABC400E5D113 /* RFC822Util.swift */,
+				63EAE3BA314D2A4C3C905A7E /* SessionMonitor.swift */,
 				9F4A78872E446B0C00F64B7D /* SubscriptionUtilities.swift */,
+				3D44004DA90C30B863EBCE67 /* SudoLogging+Extension.swift */,
 				EM0008002E5A00000000000B /* SwipeActionResolver.swift */,
 				EM0009002E5A00000000000C /* VerificationCodeValidation.swift */,
 			);
@@ -523,70 +544,24 @@
 			isa = PBXGroup;
 			children = (
 				840D86D424931E03008E4BE5 /* CreateEmailAddress */,
-				840D86CF249315A0008E4BE5 /* EmailAddressList */,
 			);
 			path = "Email Addresses";
-			sourceTree = "<group>";
-		};
-		840D86CF249315A0008E4BE5 /* EmailAddressList */ = {
-			isa = PBXGroup;
-			children = (
-				840D86D0249315C8008E4BE5 /* EmailAddressListViewController.swift */,
-				840D86D1249315C8008E4BE5 /* EmailAddressListViewController.xib */,
-			);
-			path = EmailAddressList;
 			sourceTree = "<group>";
 		};
 		840D86D424931E03008E4BE5 /* CreateEmailAddress */ = {
 			isa = PBXGroup;
 			children = (
-				840D86D724932C8A008E4BE5 /* CreateEmailAddressViewController.swift */,
-				840D86D824932C8A008E4BE5 /* CreateEmailAddressViewController.xib */,
+				1C93B05EB3235D1F26FE31EC /* CreateEmailAddressView.swift */,
+				CCF51F3CFBE918FAF919A3D3 /* CreateEmailAddressViewModel.swift */,
 			);
 			path = CreateEmailAddress;
-			sourceTree = "<group>";
-		};
-		841252582533D70900C98ED3 /* InputFormTableViewCell */ = {
-			isa = PBXGroup;
-			children = (
-				8412525E2533D7A100C98ED3 /* InputFormTableViewCell.swift */,
-				8412525D2533D7A100C98ED3 /* InputFormTableViewCell.xib */,
-			);
-			path = InputFormTableViewCell;
-			sourceTree = "<group>";
-		};
-		84309D5D2463FFC900F48ECC /* LearnMoreView */ = {
-			isa = PBXGroup;
-			children = (
-				84309D5E2463FFEC00F48ECC /* LearnMoreView.swift */,
-				84309D602463FFF900F48ECC /* LearnMoreView.xib */,
-			);
-			path = LearnMoreView;
-			sourceTree = "<group>";
-		};
-		84403FDA245AAF5C00B2EBF2 /* Registration */ = {
-			isa = PBXGroup;
-			children = (
-				CF2571BE2444EB7B0053334E /* RegistrationViewController.swift */,
-				8470A692245B7DC900575C26 /* RegistrationViewController.xib */,
-			);
-			path = Registration;
-			sourceTree = "<group>";
-		};
-		84403FDB245AAF6F00B2EBF2 /* SudoList */ = {
-			isa = PBXGroup;
-			children = (
-				CF2571C02444EBB80053334E /* SudoListViewController.swift */,
-				8470C8F4245AD55700439F92 /* SudoListViewController.xib */,
-			);
-			path = SudoList;
 			sourceTree = "<group>";
 		};
 		84403FDC245AAF7800B2EBF2 /* CreateSudo */ = {
 			isa = PBXGroup;
 			children = (
-				CF2571C22444EC0B0053334E /* CreateSudoViewController.swift */,
-				8440400C245AB56D00B2EBF2 /* CreateSudoViewController.xib */,
+				10947CA4A1DA3CED4EE34B5A /* CreateSudoView.swift */,
+				1958212D2927EC36C556C14D /* CreateSudoViewModel.swift */,
 			);
 			path = CreateSudo;
 			sourceTree = "<group>";
@@ -595,47 +570,18 @@
 			isa = PBXGroup;
 			children = (
 				84403FDC245AAF7800B2EBF2 /* CreateSudo */,
-				84403FDB245AAF6F00B2EBF2 /* SudoList */,
+				B404CB00B6585796B21D8C85 /* EditSudo */,
+				AB6FB866A670DA7226C8C3AC /* SudoDetail */,
 			);
 			path = Sudos;
-			sourceTree = "<group>";
-		};
-		845A8B31246E538D00FAFB42 /* ActivityAlertViewController */ = {
-			isa = PBXGroup;
-			children = (
-				845A8B32247204E600FAFB42 /* ActivityAlertViewController.swift */,
-				845A8B33247204E600FAFB42 /* ActivityAlertViewController.xib */,
-			);
-			path = ActivityAlertViewController;
 			sourceTree = "<group>";
 		};
 		8470A6A62461444F00575C26 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
-				8470A6A72461445700575C26 /* UI */,
+				3FB5AF9D4DCE95715D037CD6 /* Components */,
 			);
 			path = Shared;
-			sourceTree = "<group>";
-		};
-		8470A6A72461445700575C26 /* UI */ = {
-			isa = PBXGroup;
-			children = (
-				845A8B31246E538D00FAFB42 /* ActivityAlertViewController */,
-				847EF2C924BFE46000423B74 /* DateLabel */,
-				841252582533D70900C98ED3 /* InputFormTableViewCell */,
-				84309D5D2463FFC900F48ECC /* LearnMoreView */,
-				511C50732BE0B99E006A377E /* EmailAttachmentsListController.swift */,
-			);
-			path = UI;
-			sourceTree = "<group>";
-		};
-		8470C8EF245AD0C600439F92 /* Main Menu */ = {
-			isa = PBXGroup;
-			children = (
-				8470C8F0245AD0E200439F92 /* MainMenuViewController.swift */,
-				8470C8F1245AD0E200439F92 /* MainMenuViewController.xib */,
-			);
-			path = "Main Menu";
 			sourceTree = "<group>";
 		};
 		84770ABE24C8FF7A00FC8C8D /* Data */ = {
@@ -669,62 +615,11 @@
 			path = Extensions;
 			sourceTree = "<group>";
 		};
-		847EF2C924BFE46000423B74 /* DateLabel */ = {
-			isa = PBXGroup;
-			children = (
-				847EF2CA24BFE49500423B74 /* DateLabel.swift */,
-			);
-			path = DateLabel;
-			sourceTree = "<group>";
-		};
-		847EF2CC24BFE5D600423B74 /* Shared */ = {
-			isa = PBXGroup;
-			children = (
-				847EF2CD24BFE5DC00423B74 /* UI */,
-			);
-			path = Shared;
-			sourceTree = "<group>";
-		};
-		847EF2CD24BFE5DC00423B74 /* UI */ = {
-			isa = PBXGroup;
-			children = (
-				847EF2CE24BFE5DF00423B74 /* DateLabel */,
-				8403255B24C519360049C403 /* LearnMoreView */,
-			);
-			path = UI;
-			sourceTree = "<group>";
-		};
-		847EF2CE24BFE5DF00423B74 /* DateLabel */ = {
-			isa = PBXGroup;
-			children = (
-				847EF2CF24BFE5EB00423B74 /* DateLabelTests.swift */,
-			);
-			path = DateLabel;
-			sourceTree = "<group>";
-		};
-		8483150E24B84A24004E89EA /* UI */ = {
-			isa = PBXGroup;
-			children = (
-				9F97B79B2B73210000384FE7 /* BlockedAddressTableViewCell.swift */,
-				9F97B79D2B732FA200384FE7 /* BlockedAddressTableViewCell.xib */,
-				67014B61249AC482008733E8 /* EmailMessageTableViewCell.swift */,
-				67014B5F249AC360008733E8 /* EmailMessageTableViewCell.xib */,
-				9538907F2963F6E100EE81EA /* FolderSwitcherView.swift */,
-			);
-			path = UI;
-			sourceTree = "<group>";
-		};
-		8483150F24B84AA9004E89EA /* UI */ = {
-			isa = PBXGroup;
-			children = (
-				8483151024B84ABF004E89EA /* EmailMessageTableViewCellTests.swift */,
-			);
-			path = UI;
-			sourceTree = "<group>";
-		};
 		84A4560224B5988A002DBF0D /* Email Messages */ = {
 			isa = PBXGroup;
 			children = (
+				A1909D215435C7E703524FFF /* CustomFolders */,
+				2C30054116F70BE85D664E2E /* EmailAddressSettings */,
 				84A4560824B598DF002DBF0D /* EmailMessageList */,
 				84A4560724B598D6002DBF0D /* ReadEmailMessage */,
 				84A4560924B598E7002DBF0D /* SendEmailMessage */,
@@ -732,18 +627,10 @@
 			path = "Email Messages";
 			sourceTree = "<group>";
 		};
-		84A4560524B598B5002DBF0D /* Registration */ = {
-			isa = PBXGroup;
-			children = (
-				9557447D24A5C0320057A845 /* RegistrationViewControllerTests.swift */,
-			);
-			path = Registration;
-			sourceTree = "<group>";
-		};
 		84A4560724B598D6002DBF0D /* ReadEmailMessage */ = {
 			isa = PBXGroup;
 			children = (
-				95C0CE0724AACE190024BFBB /* ReadEmailMessageViewControllerTests.swift */,
+				36037A3620E037017B65D6C6 /* ReadEmailMessageViewModelTests.swift */,
 			);
 			path = ReadEmailMessage;
 			sourceTree = "<group>";
@@ -751,8 +638,8 @@
 		84A4560824B598DF002DBF0D /* EmailMessageList */ = {
 			isa = PBXGroup;
 			children = (
-				8483150F24B84AA9004E89EA /* UI */,
-				84A4560A24B59916002DBF0D /* EmailMessageListViewControllerTests.swift */,
+				3C3A4FB33DF0D5426DFF624A /* EmailMessageListViewModelTests.swift */,
+				6EE0315979BA332515CDA294 /* EmailMessageRowTests.swift */,
 			);
 			path = EmailMessageList;
 			sourceTree = "<group>";
@@ -760,42 +647,23 @@
 		84A4560924B598E7002DBF0D /* SendEmailMessage */ = {
 			isa = PBXGroup;
 			children = (
-				67C8207F24B2AEDD00E5D113 /* SendEmailMessageViewControllerTests.swift */,
+				BCD3DE0F5283325FE599CDD5 /* SendEmailMessageViewModelTests.swift */,
 			);
 			path = SendEmailMessage;
 			sourceTree = "<group>";
 		};
-		84EC6CA324C15C70008FDED4 /* UI */ = {
+		8AB97AF3E08999B978EABE98 /* Authentication */ = {
 			isa = PBXGroup;
 			children = (
-				84EC6CA424C15C77008FDED4 /* BodyTableViewCell */,
-				84EC6CB324C169E7008FDED4 /* HeaderTableViewCell */,
+				521535BA5CDCC702BAD5CB59 /* AuthenticationView.swift */,
+				60C32EA5BE96EC01DA31AF1D /* AuthenticationViewModel.swift */,
 			);
-			path = UI;
-			sourceTree = "<group>";
-		};
-		84EC6CA424C15C77008FDED4 /* BodyTableViewCell */ = {
-			isa = PBXGroup;
-			children = (
-				84EC6CAB24C1652B008FDED4 /* BodyTableViewCell.swift */,
-				84EC6CAC24C1652B008FDED4 /* BodyTableViewCell.xib */,
-			);
-			path = BodyTableViewCell;
-			sourceTree = "<group>";
-		};
-		84EC6CB324C169E7008FDED4 /* HeaderTableViewCell */ = {
-			isa = PBXGroup;
-			children = (
-				84EC6CAF24C169E3008FDED4 /* HeaderTableViewCell.swift */,
-				84EC6CB024C169E3008FDED4 /* HeaderTableViewCell.xib */,
-			);
-			path = HeaderTableViewCell;
+			path = Authentication;
 			sourceTree = "<group>";
 		};
 		9557447924A5BF730057A845 /* Extensions */ = {
 			isa = PBXGroup;
 			children = (
-				95C0CE0124AAAECC0024BFBB /* XCTestCase+CustomAssertions.swift */,
 				95C0CE0324AAC8AB0024BFBB /* XCTestCase+Utility.swift */,
 				95C0CE0524AAC90E0024BFBB /* XCTestCaseExpectation+Convenience.swift */,
 			);
@@ -805,9 +673,9 @@
 		9557447B24A5BF950057A845 /* Utilities */ = {
 			isa = PBXGroup;
 			children = (
-				EM00T2002E5A00000000000E /* AliasListFilterTests.swift */,
 				8403255E24C51C000049C403 /* AuthenticatorTests.swift */,
 				EM00T1002E5A00000000000D /* EmailValidationTests.swift */,
+				9BBDAA2B3B7D9804D492205D /* MessageDateFormatterTests.swift */,
 				67C8207D24AAA1FA00E5D113 /* RFC822UtilTest.swift */,
 				EM00T3002E5A00000000000F /* SwipeActionResolverTests.swift */,
 				EM00T4002E5A000000000010 /* VerificationCodeValidationTests.swift */,
@@ -821,7 +689,7 @@
 				9566E3CA2505E84F002A2DD3 /* Email Addresses */,
 				EM01MG012E5B000000000004 /* Email Aliases */,
 				84A4560224B5988A002DBF0D /* Email Messages */,
-				84A4560524B598B5002DBF0D /* Registration */,
+				DD6BDC5C1B9FE5D55C9B2B3A /* Home */,
 				9566E3D12509ABAA002A2DD3 /* Sudos */,
 			);
 			path = Views;
@@ -859,7 +727,6 @@
 			isa = PBXGroup;
 			children = (
 				9566E3CB2505E882002A2DD3 /* CreateEmailAddress */,
-				9566E3CE25084F6C002A2DD3 /* EmailAddressList */,
 			);
 			path = "Email Addresses";
 			sourceTree = "<group>";
@@ -867,40 +734,24 @@
 		9566E3CB2505E882002A2DD3 /* CreateEmailAddress */ = {
 			isa = PBXGroup;
 			children = (
-				9566E3CC2505E8E2002A2DD3 /* CreateEmailAddressViewControllerTests.swift */,
+				E7D1EA7D7AB320A79214B510 /* CreateEmailAddressViewModelTests.swift */,
 			);
 			path = CreateEmailAddress;
-			sourceTree = "<group>";
-		};
-		9566E3CE25084F6C002A2DD3 /* EmailAddressList */ = {
-			isa = PBXGroup;
-			children = (
-				9566E3CF25084FB9002A2DD3 /* EmailAddressListViewControllerTests.swift */,
-			);
-			path = EmailAddressList;
 			sourceTree = "<group>";
 		};
 		9566E3D12509ABAA002A2DD3 /* Sudos */ = {
 			isa = PBXGroup;
 			children = (
 				9566E3D52509F60A002A2DD3 /* CreateSudo */,
-				9566E3D22509ABBC002A2DD3 /* SudoList */,
+				5F6BCE499B7936B2952B4FA0 /* SudoDetail */,
 			);
 			path = Sudos;
-			sourceTree = "<group>";
-		};
-		9566E3D22509ABBC002A2DD3 /* SudoList */ = {
-			isa = PBXGroup;
-			children = (
-				9566E3D32509ABFD002A2DD3 /* SudoListViewControllerTests.swift */,
-			);
-			path = SudoList;
 			sourceTree = "<group>";
 		};
 		9566E3D52509F60A002A2DD3 /* CreateSudo */ = {
 			isa = PBXGroup;
 			children = (
-				9566E3D62509F638002A2DD3 /* CreateSudoViewControllerTests.swift */,
+				D56B92936B027A2316FBDB5B /* CreateSudoViewModelTests.swift */,
 			);
 			path = CreateSudo;
 			sourceTree = "<group>";
@@ -916,22 +767,35 @@
 		95C0CE0F24AEA2FD0024BFBB /* Tests */ = {
 			isa = PBXGroup;
 			children = (
+				96E58726D1051AC9BAAC7119 /* App */,
 				847EF2BE24BE789300423B74 /* Extensions */,
-				847EF2CC24BFE5D600423B74 /* Shared */,
 				9557447B24A5BF950057A845 /* Utilities */,
 				9557447C24A5BFA60057A845 /* Views */,
 			);
 			path = Tests;
 			sourceTree = "<group>";
 		};
+		96E58726D1051AC9BAAC7119 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A340489D792007B8D710ED42 /* AppStateTests.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
 		9FAAE9C82D2B481900687D4C /* CustomFolders */ = {
 			isa = PBXGroup;
 			children = (
-				9FF172962D265CDD00C3BFF8 /* CreateCustomFolderViewController.swift */,
-				9FF1729C2D273D6800C3BFF8 /* CreateCustomFolderViewController.xib */,
-				9FAAE9C92D2B484D00687D4C /* UpdateCustomFolderInputData.swift */,
-				9FAAE9C62D2B417700687D4C /* UpdateCustomFolderViewController.swift */,
-				9FAAE9CB2D2B4E6700687D4C /* UpdateCustomFolderViewController.xib */,
+				E8D510CB93467BA330F47E06 /* CustomFolderView.swift */,
+				6193BE5AFDBEC3F5E89B9BF8 /* CustomFolderViewModel.swift */,
+			);
+			path = CustomFolders;
+			sourceTree = "<group>";
+		};
+		A1909D215435C7E703524FFF /* CustomFolders */ = {
+			isa = PBXGroup;
+			children = (
+				374D3CA64300E185C233D919 /* CustomFolderViewModelTests.swift */,
 			);
 			path = CustomFolders;
 			sourceTree = "<group>";
@@ -956,6 +820,7 @@
 				5D86DB222C1269450061BF58 /* EmailExampleNotificationServiceExtensionTests */,
 				AB5B9DB0240EC5D100E4E5D8 /* Products */,
 				A7EB4797332B81CE5CE439FB /* Frameworks */,
+				02F5DD4A60E4C0EF5A1DBD3E /* Shared */,
 			);
 			sourceTree = "<group>";
 		};
@@ -974,44 +839,88 @@
 			isa = PBXGroup;
 			children = (
 				84077A36245A9A0A004186BE /* Extensions */,
+				BD0A765BC5E10C961624F9BC /* Navigation */,
 				8470A6A62461444F00575C26 /* Shared */,
 				84077A38245AAABA004186BE /* Utilities */,
 				84077A37245AA9E4004186BE /* Views */,
 				AB5B9DB2240EC5D100E4E5D8 /* AppDelegate.swift */,
 				8470C8ED245ACCB400439F92 /* AppDependencies.swift */,
+				37FB59F398C9617B5352FBE6 /* AppState.swift */,
 				AB5B9DBB240EC5D300E4E5D8 /* Assets.xcassets */,
 				5D86DB5A2C16A0300061BF58 /* EmailExample.entitlements */,
+				CF9386C59D847221B8FA9320 /* EmailExampleApp.swift */,
 				AB5B9DC0240EC5D300E4E5D8 /* Info.plist */,
-				AB5B9DBD240EC5D300E4E5D8 /* LaunchScreen.storyboard */,
-				AB5B9DB8240EC5D100E4E5D8 /* Main.storyboard */,
 			);
 			path = EmailExample;
+			sourceTree = "<group>";
+		};
+		AB6FB866A670DA7226C8C3AC /* SudoDetail */ = {
+			isa = PBXGroup;
+			children = (
+				A4B77369482538DFD6FE0AFA /* SudoDetailView.swift */,
+				AE577599D2FBEE676D9DE981 /* SudoDetailViewModel.swift */,
+			);
+			path = SudoDetail;
+			sourceTree = "<group>";
+		};
+		B404CB00B6585796B21D8C85 /* EditSudo */ = {
+			isa = PBXGroup;
+			children = (
+				869CA2BA3D797B87013E5690 /* EditSudoView.swift */,
+				193E1B9BA0D76B4D094CCD72 /* EditSudoViewModel.swift */,
+			);
+			path = EditSudo;
+			sourceTree = "<group>";
+		};
+		BD0A765BC5E10C961624F9BC /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				C15F96947CF35082A49D1712 /* Router.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		C0913CA14DE8F3987FCB8CCB /* KeyImportExport */ = {
+			isa = PBXGroup;
+			children = (
+				D54A3D73FD3AF2CA876ADCC6 /* KeyBackupPasswordView.swift */,
+				AEFE23F716DC3A60E4B262A3 /* KeyImportExportView.swift */,
+				562AB1829B9979AA1C9435C3 /* KeyImportExportViewModel.swift */,
+			);
+			path = KeyImportExport;
+			sourceTree = "<group>";
+		};
+		CFBD0AF1DE6DE6CB6A9E56B0 /* UserDetails */ = {
+			isa = PBXGroup;
+			children = (
+				B54062AC66154F23420E6343 /* UserDetailsView.swift */,
+				5CB327B85C92B573297C717C /* UserDetailsViewModel.swift */,
+			);
+			path = UserDetails;
+			sourceTree = "<group>";
+		};
+		DD6BDC5C1B9FE5D55C9B2B3A /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				A5A393BFBD15B864CCE7F8CF /* HomeViewModelTests.swift */,
+			);
+			path = Home;
 			sourceTree = "<group>";
 		};
 		EM000G002E5A000000000010 /* Email Aliases */ = {
 			isa = PBXGroup;
 			children = (
 				EM000G022E5A000000000012 /* CreateEmailAlias */,
-				EM000G012E5A000000000011 /* EmailAliasList */,
 				EM000G032E5A000000000013 /* UpdateEmailAlias */,
 			);
 			path = "Email Aliases";
 			sourceTree = "<group>";
 		};
-		EM000G012E5A000000000011 /* EmailAliasList */ = {
-			isa = PBXGroup;
-			children = (
-				EM0001002E5A000000000001 /* EmailAliasListViewController.swift */,
-				EM0001020E5A000000000002 /* EmailAliasListViewController.xib */,
-			);
-			path = EmailAliasList;
-			sourceTree = "<group>";
-		};
 		EM000G022E5A000000000012 /* CreateEmailAlias */ = {
 			isa = PBXGroup;
 			children = (
-				EM0002002E5A000000000003 /* CreateEmailAliasViewController.swift */,
-				EM0002020E5A000000000004 /* CreateEmailAliasViewController.xib */,
+				631FDC956B4FC2CF2BB00CD4 /* CreateEmailAliasView.swift */,
+				DB1C7055CA1EDF5E653BA7C0 /* CreateEmailAliasViewModel.swift */,
 			);
 			path = CreateEmailAlias;
 			sourceTree = "<group>";
@@ -1019,8 +928,8 @@
 		EM000G032E5A000000000013 /* UpdateEmailAlias */ = {
 			isa = PBXGroup;
 			children = (
-				EM0003002E5A000000000005 /* UpdateEmailAliasViewController.swift */,
-				EM0003020E5A000000000006 /* UpdateEmailAliasViewController.xib */,
+				20764CA5493D6737A05BA1B5 /* UpdateEmailAliasView.swift */,
+				40CCDE8F31C8F761865DB5B2 /* UpdateEmailAliasViewModel.swift */,
 			);
 			path = UpdateEmailAlias;
 			sourceTree = "<group>";
@@ -1029,24 +938,15 @@
 			isa = PBXGroup;
 			children = (
 				EM01MG032E5B000000000006 /* CreateEmailAlias */,
-				EM01MG022E5B000000000005 /* EmailAliasList */,
 				EM01MG042E5B000000000007 /* UpdateEmailAlias */,
 			);
 			path = "Email Aliases";
 			sourceTree = "<group>";
 		};
-		EM01MG022E5B000000000005 /* EmailAliasList */ = {
-			isa = PBXGroup;
-			children = (
-				EM01ML022E5B000000000001 /* EmailAliasListViewControllerTests.swift */,
-			);
-			path = EmailAliasList;
-			sourceTree = "<group>";
-		};
 		EM01MG032E5B000000000006 /* CreateEmailAlias */ = {
 			isa = PBXGroup;
 			children = (
-				EM01CM022E5B000000000002 /* CreateEmailAliasViewControllerTests.swift */,
+				8E49278C61164EF038318AC9 /* CreateEmailAliasViewModelTests.swift */,
 			);
 			path = CreateEmailAlias;
 			sourceTree = "<group>";
@@ -1054,7 +954,7 @@
 		EM01MG042E5B000000000007 /* UpdateEmailAlias */ = {
 			isa = PBXGroup;
 			children = (
-				EM01UM022E5B000000000003 /* UpdateEmailAliasViewControllerTests.swift */,
+				77298366BA09518C87B53C59 /* UpdateEmailAliasViewModelTests.swift */,
 			);
 			path = UpdateEmailAlias;
 			sourceTree = "<group>";
@@ -1222,32 +1122,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				845A8B35247204E600FAFB42 /* ActivityAlertViewController.xib in Resources */,
 				511C507A2BE21924006A377E /* anonyome.png in Resources */,
 				AB5B9DBC240EC5D300E4E5D8 /* Assets.xcassets in Resources */,
-				9F97B79E2B732FA200384FE7 /* BlockedAddressTableViewCell.xib in Resources */,
-				84EC6CAE24C1652B008FDED4 /* BodyTableViewCell.xib in Resources */,
-				9FF1729D2D273D6800C3BFF8 /* CreateCustomFolderViewController.xib in Resources */,
-				840D86DA24932C8A008E4BE5 /* CreateEmailAddressViewController.xib in Resources */,
-				EM0002032E5A000000000004 /* CreateEmailAliasViewController.xib in Resources */,
-				8440400D245AB56D00B2EBF2 /* CreateSudoViewController.xib in Resources */,
-				840D86D3249315C8008E4BE5 /* EmailAddressListViewController.xib in Resources */,
-				5DD45E312C298210004E2979 /* EmailAddressSettingsViewController.xib in Resources */,
-				EM0001032E5A000000000002 /* EmailAliasListViewController.xib in Resources */,
-				67014B5924983E77008733E8 /* EmailMessageListViewController.xib in Resources */,
-				67014B60249AC360008733E8 /* EmailMessageTableViewCell.xib in Resources */,
-				84EC6CB224C169E3008FDED4 /* HeaderTableViewCell.xib in Resources */,
-				8412525F2533D7A100C98ED3 /* InputFormTableViewCell.xib in Resources */,
-				AB5B9DBF240EC5D300E4E5D8 /* LaunchScreen.storyboard in Resources */,
-				84309D612463FFF900F48ECC /* LearnMoreView.xib in Resources */,
-				AB5B9DBA240EC5D100E4E5D8 /* Main.storyboard in Resources */,
-				8470C8F3245AD0E200439F92 /* MainMenuViewController.xib in Resources */,
-				8428891D249AE3EB00D39E6C /* ReadEmailMessageViewController.xib in Resources */,
-				8470A693245B7DC900575C26 /* RegistrationViewController.xib in Resources */,
-				84288921249AE44F00D39E6C /* SendEmailMessageViewController.xib in Resources */,
-				8470C8F5245AD55700439F92 /* SudoListViewController.xib in Resources */,
-				9FAAE9CC2D2B4E6800687D4C /* UpdateCustomFolderViewController.xib in Resources */,
-				EM0003032E5A000000000006 /* UpdateEmailAliasViewController.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1298,6 +1174,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5D86DB152C12692E0061BF58 /* EmailExampleNotificationService.swift in Sources */,
+				5D4F70EC5F7294288FBB7E35 /* KeyNamespaces.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1307,6 +1184,7 @@
 			files = (
 				5D327CC42C322B5A0010D1BA /* EmailExampleNotificationService.swift in Sources */,
 				5D86DB242C1269450061BF58 /* EmailExampleNotificationServiceExtensionTests.swift in Sources */,
+				2809FC633BEEB415C8136C7A /* KeyNamespaces.swift in Sources */,
 				5D327CBE2C321D850010D1BA /* SudoEmailNotifiableClientMock.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -1315,44 +1193,42 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EM00T2012E5A00000000000E /* AliasListFilterTests.swift in Sources */,
 				8483152224BC3B11004E89EA /* AnyError.swift in Sources */,
+				BECB9384EF20CCF910F8844A /* AppStateTests.swift in Sources */,
 				848314EA24B7E564004E89EA /* AuthenticatorMock.swift in Sources */,
 				8403255F24C51C000049C403 /* AuthenticatorTests.swift in Sources */,
-				9566E3CD2505E8E2002A2DD3 /* CreateEmailAddressViewControllerTests.swift in Sources */,
-				EM01CM012E5B000000000002 /* CreateEmailAliasViewControllerTests.swift in Sources */,
-				9566E3D72509F638002A2DD3 /* CreateSudoViewControllerTests.swift in Sources */,
+				554DC4314A2D96ACF46081C3 /* CreateEmailAddressViewModelTests.swift in Sources */,
+				ED0BDF9CB63DF48610D47FB0 /* CreateEmailAliasViewModelTests.swift in Sources */,
+				C874D45030F166FC7823EC2F /* CreateSudoViewModelTests.swift in Sources */,
+				D2CF485F8E9843F22C0DFA36 /* CustomFolderViewModelTests.swift in Sources */,
 				847EF2C424BE799000423B74 /* DataFactory+EmailSDK.swift in Sources */,
 				95A92DB9286D5CE900D9FAA2 /* DataFactory+EntitlementsSDK.swift in Sources */,
 				84770AC324C9020200FC8C8D /* DataFactory+TestData.swift in Sources */,
 				847EF2C224BE796F00423B74 /* DataFactoryNamespace.swift in Sources */,
-				847EF2D024BFE5EB00423B74 /* DateLabelTests.swift in Sources */,
-				9566E3D025084FB9002A2DD3 /* EmailAddressListViewControllerTests.swift in Sources */,
-				EM01ML012E5B000000000001 /* EmailAliasListViewControllerTests.swift in Sources */,
+				BCA77EE4AC91BEBE51001073 /* EmailAddressSettingsViewModelTests.swift in Sources */,
 				9557448124A5C1120057A845 /* EmailExampleTestUtility.swift in Sources */,
 				847EF2C024BE790C00423B74 /* EmailMessage+CreatedDescendingTests.swift in Sources */,
-				84A4560B24B59916002DBF0D /* EmailMessageListViewControllerTests.swift in Sources */,
-				8483151124B84ABF004E89EA /* EmailMessageTableViewCellTests.swift in Sources */,
+				C60CC76F3125CE7A8AB7CC84 /* EmailMessageListViewModelTests.swift in Sources */,
+				153F6FA2F0E957D431A20AEF /* EmailMessageRowTests.swift in Sources */,
 				EM00T1012E5A00000000000D /* EmailValidationTests.swift in Sources */,
 				8403256524C5214B0049C403 /* FileReadableMock.swift in Sources */,
+				B9E935DDF467528C0160219F /* HomeViewModelTests.swift in Sources */,
 				8403256124C51CB50049C403 /* KeyManagerMock.swift in Sources */,
-				8403255D24C5194A0049C403 /* LearnMoreViewTests.swift in Sources */,
-				95C0CE0824AACE190024BFBB /* ReadEmailMessageViewControllerTests.swift in Sources */,
-				9557447E24A5C0320057A845 /* RegistrationViewControllerTests.swift in Sources */,
+				D5763A00EB97D4DF1A5D0658 /* MessageDateFormatterTests.swift in Sources */,
+				685DA63C3FB4C411DD3C59EE /* ReadEmailMessageViewModelTests.swift in Sources */,
 				67C8207E24AAA1FA00E5D113 /* RFC822UtilTest.swift in Sources */,
-				67C8208024B2AEDD00E5D113 /* SendEmailMessageViewControllerTests.swift in Sources */,
+				D43C023128A801367F68C2A3 /* SendEmailMessageViewModelTests.swift in Sources */,
+				5CC8C8AF4EB067E82B2362E5 /* SudoDetailViewModelTests.swift in Sources */,
 				95C0CE0024A9A6230024BFBB /* SudoEmailClientMock.swift in Sources */,
 				95C0CDFE24A9A1570024BFBB /* SudoEmailClientSpy.swift in Sources */,
 				95A92DB7286CFDD100D9FAA2 /* SudoEntitlementsClientMock.swift in Sources */,
-				9566E3D42509ABFD002A2DD3 /* SudoListViewControllerTests.swift in Sources */,
 				5D22F42E2C1AA78200AE54C9 /* SudoNotificationClientMock.swift in Sources */,
 				9557448424A5C2BD0057A845 /* SudoProfilesClientMock.swift in Sources */,
 				EM00T3012E5A00000000000F /* SwipeActionResolverTests.swift in Sources */,
 				8483150D24B82BC7004E89EA /* UITableViewCellMockSpy.swift in Sources */,
 				8483150B24B82113004E89EA /* UITableViewMockSpy.swift in Sources */,
-				EM01UM012E5B000000000003 /* UpdateEmailAliasViewControllerTests.swift in Sources */,
+				CE3BDC79D6B9255AA4D1BCEE /* UpdateEmailAliasViewModelTests.swift in Sources */,
 				EM00T4012E5A000000000010 /* VerificationCodeValidationTests.swift in Sources */,
-				95C0CE0224AAAECC0024BFBB /* XCTestCase+CustomAssertions.swift in Sources */,
 				95C0CE0424AAC8AB0024BFBB /* XCTestCase+Utility.swift in Sources */,
 				95C0CE0624AAC90E0024BFBB /* XCTestCaseExpectation+Convenience.swift in Sources */,
 			);
@@ -1362,55 +1238,68 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				845A8B34247204E600FAFB42 /* ActivityAlertViewController.swift in Sources */,
-				EM0005012E5A000000000008 /* AliasListFilter.swift in Sources */,
-				EM0006012E5A000000000009 /* AliasStatusColor.swift in Sources */,
-				EM0007012E5A00000000000A /* AliasTypeSegment.swift in Sources */,
 				848314EC24B7E7E2004E89EA /* AppDelegate+IsUnitTestRunning.swift in Sources */,
 				5D22F4342C1AAE9D00AE54C9 /* AppDelegate+UNUserNotificationCenter.swift in Sources */,
 				AB5B9DB3240EC5D100E4E5D8 /* AppDelegate.swift in Sources */,
 				8470C8EE245ACCB400439F92 /* AppDependencies.swift in Sources */,
+				FA33E565B6465A6D75676177 /* AppState.swift in Sources */,
+				D8A79C22B19B54CD0BBDC6EA /* AuthenticationStrategy.swift in Sources */,
+				9DB10D9A977CB96132F4B81E /* AuthenticationView.swift in Sources */,
+				2D3DFB46D1DD780ACDF8F206 /* AuthenticationViewModel.swift in Sources */,
 				AB93CADA240EF6FB0065AF50 /* Authenticator.swift in Sources */,
-				9F97B79C2B73210000384FE7 /* BlockedAddressTableViewCell.swift in Sources */,
-				84EC6CAD24C1652B008FDED4 /* BodyTableViewCell.swift in Sources */,
-				9FF172972D265CDD00C3BFF8 /* CreateCustomFolderViewController.swift in Sources */,
-				840D86D924932C8A008E4BE5 /* CreateEmailAddressViewController.swift in Sources */,
-				EM0002012E5A000000000003 /* CreateEmailAliasViewController.swift in Sources */,
-				CF2571C32444EC0B0053334E /* CreateSudoViewController.swift in Sources */,
+				CFFD0C00F6C9D3F60F8E2B1E /* CreateEmailAddressView.swift in Sources */,
+				BE0E45896DFE880B905E789B /* CreateEmailAddressViewModel.swift in Sources */,
+				67462D9408DC3CD8F4479A12 /* CreateEmailAliasView.swift in Sources */,
+				B45CBCBF76289EA2C7B01EB3 /* CreateEmailAliasViewModel.swift in Sources */,
+				35281CB8F80CF8F3DDBDB3BD /* CreateSudoView.swift in Sources */,
+				F3D47D85643F6D2DB628ACE6 /* CreateSudoViewModel.swift in Sources */,
+				CA14F43AD0B8BC3A492DEB08 /* CustomFolderView.swift in Sources */,
+				3C24E9526B684E2A38C40157 /* CustomFolderViewModel.swift in Sources */,
 				5D22F4322C1AAD6A00AE54C9 /* Data+Print.swift in Sources */,
 				67014B64249ADBCD008733E8 /* Date+Formatting.swift in Sources */,
-				847EF2CB24BFE49500423B74 /* DateLabel.swift in Sources */,
-				840D86D2249315C8008E4BE5 /* EmailAddressListViewController.swift in Sources */,
-				5DD45E2F2C29327F004E2979 /* EmailAddressSettingsViewController.swift in Sources */,
-				EM0001012E5A000000000001 /* EmailAliasListViewController.swift in Sources */,
-				511C50742BE0B99E006A377E /* EmailAttachmentsListController.swift in Sources */,
+				3B7CC14CD561C1B9CF946489 /* EditSudoView.swift in Sources */,
+				D58BE6C1B01596E93FD0AED3 /* EditSudoViewModel.swift in Sources */,
+				C1FE482D53A080CDE2CECD70 /* EmailAddressSettingsView.swift in Sources */,
+				5F087AD73BD515C8CDEF9145 /* EmailAddressSettingsViewModel.swift in Sources */,
+				A1C9CEFFB7E5C8DBDDEC8FAD /* EmailExampleApp.swift in Sources */,
+				B98D0D94072E5069239A2A49 /* EmailKeyMode.swift in Sources */,
 				847EF2BD24BE77B400423B74 /* EmailMessage+CreatedDescending.swift in Sources */,
-				67014B5D24983FC6008733E8 /* EmailMessageListViewController.swift in Sources */,
-				67014B62249AC482008733E8 /* EmailMessageTableViewCell.swift in Sources */,
+				C953AA3B254CD3CA3957588D /* EmailMessageListView.swift in Sources */,
+				C95514CCE3267E0A392CA1E8 /* EmailMessageListViewModel.swift in Sources */,
 				EM0004012E5A000000000007 /* EmailValidation.swift in Sources */,
-				51B8E1622BD8B1D4000366F4 /* FilePickerViewController.swift in Sources */,
+				E9D437FFFAE6636AC42E783C /* EntitlementsView.swift in Sources */,
+				2B4A4C2A6E6B8626F77B61C6 /* EntitlementsViewModel.swift in Sources */,
 				8403256324C5213A0049C403 /* FileReadable.swift in Sources */,
-				953890802963F6E100EE81EA /* FolderSwitcherView.swift in Sources */,
-				84EC6CB124C169E3008FDED4 /* HeaderTableViewCell.swift in Sources */,
-				0CB349EC2C40B3C900C31065 /* ImagePickerViewController.swift in Sources */,
-				841252602533D7A100C98ED3 /* InputFormTableViewCell.swift in Sources */,
-				84309D5F2463FFEC00F48ECC /* LearnMoreView.swift in Sources */,
-				8470C8F2245AD0E200439F92 /* MainMenuViewController.swift in Sources */,
-				8428891C249AE3EB00D39E6C /* ReadEmailMessageViewController.swift in Sources */,
-				CF2571BF2444EB7B0053334E /* RegistrationViewController.swift in Sources */,
+				1E3EA2FB8072C550B6DE523D /* HomeView.swift in Sources */,
+				1E2AF4518E305E189A83F09B /* HomeViewModel.swift in Sources */,
+				646B768C4E500E7D1E2AC26A /* KeyBackup.swift in Sources */,
+				1384FF1CD05E1891E245B500 /* KeyBackupPasswordView.swift in Sources */,
+				DE82143B2A0BBCE62A6ABEFA /* KeyBackupService.swift in Sources */,
+				43FAA9C33E1D8E69E098DE10 /* KeyImportExportView.swift in Sources */,
+				7C5B285921E98BA7A6F21685 /* KeyImportExportViewModel.swift in Sources */,
+				3C249602DDB7479585FF082F /* KeyNamespaces.swift in Sources */,
+				01604E90F9FB11BA5A11E24B /* MessageDateFormatter.swift in Sources */,
+				9E8458C12EC29B6A5528795E /* ReadEmailMessageView.swift in Sources */,
+				DB7AE1A193C6D701C1778033 /* ReadEmailMessageViewModel.swift in Sources */,
 				67C8207C24A9ABC400E5D113 /* RFC822Util.swift in Sources */,
+				8658E324F7D631A7BC82DC0E /* Router.swift in Sources */,
+				1A7A67E5C336A6462D123F6B /* SampleButton.swift in Sources */,
 				9557447824A42AFE0057A845 /* SendEmailInputData.swift in Sources */,
-				84288920249AE44F00D39E6C /* SendEmailMessageViewController.swift in Sources */,
+				1C6336A1C0180047A67A2862 /* SendEmailMessageView.swift in Sources */,
+				EC14ED8A9A08D5A30F13961F /* SendEmailMessageViewModel.swift in Sources */,
+				9104F70830F7238016878534 /* SessionMonitor.swift in Sources */,
+				A31C02FEBAACBF82FD1F1206 /* ShareSheet.swift in Sources */,
 				9F4A78882E446B0C00F64B7D /* SubscriptionUtilities.swift in Sources */,
-				CF2571C12444EBB80053334E /* SudoListViewController.swift in Sources */,
+				68CFF52A326C7017817D24D6 /* SudoDetailView.swift in Sources */,
+				B34D4EA79CF687AF5464644A /* SudoDetailViewModel.swift in Sources */,
+				67B212155AB4AF17AE2B82C0 /* SudoLogging+Extension.swift in Sources */,
 				EM0008012E5A00000000000B /* SwipeActionResolver.swift in Sources */,
-				511C50772BE14BF1006A377E /* UIImage+ToAttributedString.swift in Sources */,
-				511C50712BE0ACC5006A377E /* UIView+Clickable.swift in Sources */,
-				84309D3F2463DC7600F48ECC /* UIView+NibLoadable.swift in Sources */,
-				CF2571D2245109BF0053334E /* UIViewController+AlertPresentation.swift in Sources */,
-				9FAAE9CA2D2B484D00687D4C /* UpdateCustomFolderInputData.swift in Sources */,
-				9FAAE9C72D2B417700687D4C /* UpdateCustomFolderViewController.swift in Sources */,
-				EM0003012E5A000000000005 /* UpdateEmailAliasViewController.swift in Sources */,
+				315B580CEC7BAA3C99AAEDF6 /* Toast.swift in Sources */,
+				A95F5447783B178054D30C83 /* UIApplication+PresentationAnchor.swift in Sources */,
+				9C6B50E7AE4280465EE4A6C4 /* UpdateEmailAliasView.swift in Sources */,
+				56E2F60E8EEF56681FD17607 /* UpdateEmailAliasViewModel.swift in Sources */,
+				347124C2F642D24EE8E5A629 /* UserDetailsView.swift in Sources */,
+				33896E7696264D94FC381B95 /* UserDetailsViewModel.swift in Sources */,
 				EM0009012E5A00000000000C /* VerificationCodeValidation.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -1434,25 +1323,6 @@
 			targetProxy = 84077A2D245A9053004186BE /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
-
-/* Begin PBXVariantGroup section */
-		AB5B9DB8240EC5D100E4E5D8 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				AB5B9DB9240EC5D100E4E5D8 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
-		AB5B9DBD240EC5D300E4E5D8 /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				AB5B9DBE240EC5D300E4E5D8 /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		5D86DB1B2C12692E0061BF58 /* Debug */ = {
@@ -1839,7 +1709,7 @@
 			repositoryURL = "https://github.com/sudoplatform/sudo-email-ios";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 25.0.0;
+				minimumVersion = 26.0.0;
 			};
 		};
 		9F528F072E444C3600A77C5F /* XCRemoteSwiftPackageReference "sudo-profiles-ios" */ = {

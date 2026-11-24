@@ -65,7 +65,9 @@ class SudoEmailClientSpy: SudoEmailClient {
         return BatchOperationResult<String, String>(status: .success)
     }
 
+    var unblockEmailAddressesByHashedValueParameter: [String]?
     func unblockEmailAddressesByHashedValue(hashedValues: [String]) async throws -> BatchOperationResult<String, String> {
+        unblockEmailAddressesByHashedValueParameter = hashedValues
         return BatchOperationResult<String, String>(status: .success)
     }
 
@@ -73,6 +75,21 @@ class SudoEmailClientSpy: SudoEmailClient {
 
     func exportKeys() throws -> Data {
         return Data.init()
+    }
+
+    func getEmailAliasById(withId id: String) async throws -> EmailAlias {
+        throw SudoEmailError.emailAliasNotFound
+    }
+
+    func listEmailAliases(withInput input: ListEmailAliasesInput) async throws -> ListOutput<EmailAliasListItem> {
+        throw SudoEmailError.emailAliasNotFound
+    }
+
+    var createSingletonKeysIfAbsentCallCount = 0
+    var createSingletonKeysIfAbsentResult = CreateSingletonKeysIfAbsentResult(keyPair: .init(created: false, keyId: "dummyKeyId"))
+    func createSingletonKeysIfAbsent() async throws -> CreateSingletonKeysIfAbsentResult {
+        createSingletonKeysIfAbsentCallCount += 1
+        return createSingletonKeysIfAbsentResult
     }
 
     var updateEmailAddressMetadataCalled: Bool = false
@@ -194,11 +211,15 @@ class SudoEmailClientSpy: SudoEmailClient {
 
     var listEmailFoldersForEmailAddressIdCalled: Bool = false
     var listEmailFoldersForEmailAddressIdParameter: SudoEmail.ListEmailFoldersForEmailAddressIdInput?
+    var listEmailFoldersForEmailAddressIdResult: SudoEmail.ListOutput<SudoEmail.EmailFolder>?
     func listEmailFoldersForEmailAddressId(
         withInput input: SudoEmail.ListEmailFoldersForEmailAddressIdInput
     ) async throws -> SudoEmail.ListOutput<SudoEmail.EmailFolder> {
         listEmailFoldersForEmailAddressIdCalled = true
         listEmailFoldersForEmailAddressIdParameter = input
+        if let listEmailFoldersForEmailAddressIdResult {
+            return listEmailFoldersForEmailAddressIdResult
+        }
         let emailFolder = DataFactory.EmailSDK.generateEmailFolder()
         return SudoEmail.ListOutput<SudoEmail.EmailFolder>(
             items: [emailFolder]
@@ -309,9 +330,10 @@ class SudoEmailClientSpy: SudoEmailClient {
     }
 
     var getConfigurationDataCalled: Bool = false
+    var getConfigurationDataResult = DataFactory.EmailSDK.generateConfigurationData()
     func getConfigurationData() async throws -> SudoEmail.ConfigurationData {
         getConfigurationDataCalled = true
-        return DataFactory.EmailSDK.generateConfigurationData()
+        return getConfigurationDataResult
     }
 
     var subscribeCalledTimes = 0
@@ -590,7 +612,7 @@ class SudoEmailClientSpy: SudoEmailClient {
         }
         throw scheduleSendDraftMessageError
     }
-    
+
     var cancelScheduledDraftMessageCalled: Bool = false
     var cancelScheduledDraftMessageParameter: SudoEmail.CancelScheduledDraftMessageInput?
     var cancelScheduledDraftMessageResult: String?
@@ -606,13 +628,14 @@ class SudoEmailClientSpy: SudoEmailClient {
         }
         throw cancelScheduledDraftMessageError
     }
-    
+
     var listScheduledDraftMessagesForEmailAddressIdCalled: Bool = false
     var listScheduledDraftMessagesForEmailAddressIdParameter: SudoEmail.ListScheduledDraftMessagesForEmailAddressIdInput?
     var listScheduledDraftMessagesForEmailAddressIdResult: SudoEmail.ListOutput<SudoEmail.ScheduledDraftMessage>?
     var listScheduledDraftMessagesForEmailAddressIdError = AnyError(
         "Please add base result to `SudoEmailClientSpy.listScheduledDraftMessagesForEmailAddressId`"
-    ) 
+    )
+
     func listScheduledDraftMessagesForEmailAddressId(
         withInput input: SudoEmail.ListScheduledDraftMessagesForEmailAddressIdInput
     ) async throws -> SudoEmail.ListOutput<SudoEmail.ScheduledDraftMessage> {
@@ -624,7 +647,6 @@ class SudoEmailClientSpy: SudoEmailClient {
         }
         throw listScheduledDraftMessagesForEmailAddressIdError
     }
-    
 
     var resetCalled: Bool = false
     func reset() async throws {

@@ -88,11 +88,17 @@ class SudoEmailClientMockSpy: SudoEmailClientSpy {
         return DataFactory.EmailSDK.generateEmailAlias(id: input.emailAliasId)
     }
 
+    /// When true, `updateEmailAlias` throws `updateEmailAliasError` instead of echoing the input.
+    var updateEmailAliasShouldFail = false
+
     override func updateEmailAlias(withInput input: UpdateEmailAliasInput) async throws -> EmailAlias {
         updateEmailAliasCalled = true
         updateEmailAliasParameter = input
         if let result = updateEmailAliasResult {
             return result
+        }
+        if updateEmailAliasShouldFail {
+            throw updateEmailAliasError
         }
         return DataFactory.EmailSDK.generateEmailAlias(id: input.emailAliasId, expiresAt: input.expiresAt, metadata: input.metadata)
     }

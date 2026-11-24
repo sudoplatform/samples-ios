@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/aws-amplify/amplify-swift",
       "state" : {
-        "revision" : "47c9ed63e04574bcb932b25b81f45d236838b81b",
-        "version" : "2.58.1"
+        "revision" : "af54a8f84ceb4c771418b0e5d8f275bc02ad834f",
+        "version" : "2.58.3"
       }
     },
     {
@@ -123,8 +123,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sudoplatform/sudo-email-ios",
       "state" : {
-        "revision" : "a57aa8d88452527b5707dcbd8a76c88821da280c",
-        "version" : "25.0.0"
+        "revision" : "40fa5e165d6e0550677d3cf8106ded39f49a7e8c",
+        "version" : "26.0.0"
       }
     },
     {

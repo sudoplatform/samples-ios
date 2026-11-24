@@ -79,6 +79,7 @@ class RFC822UtilTest: XCTestCase {
         let message = try RFC822Util.fromPlainText(data)
         // swiftlint:disable line_length
         XCTAssertEqual(
+            // swiftlint:disable:next invisible_character
             "Test\r\n\r\n﻿On 23/7/20, 8:52 am, \"6f9385bf@team-email-dev.com\" <6f9385bf@team-email-dev.com> wrote:\r\n\r\n    Test\r\n\r\n    ---------------\r\n\r\n                    Initially sent from my Outlook address.\r\n\r\n",
             message.body
         )
